@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Reel Calendar 2027</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: month calendar of keycap-style days on the left, the selected reel's brief pinned on the right (stacked on phones). */
+:root{
+  --bg:#fbf6f8; --surface:#ffffff; --ink:#2b1f29; --muted:#7b6a77; --line:#eddfe6; --key:#f4eaef; --keyedge:#dcc8d2;
+  --accent:#c93a6f;
+  --wfh:#1f7f62; --wfh-bg:#ddf2e9; --code:#6a4fc9; --code-bg:#ece6fb; --keys:#c93a6f; --keys-bg:#fbe2ec; --cozy:#a4640c; --cozy-bg:#fbedd5;
+  --f-display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --f-body:"DM Sans", system-ui, -apple-system, sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18121a; --surface:#221a23; --ink:#f6eaf1; --muted:#b7a2b1; --line:#3a2d38; --key:#2a2029; --keyedge:#140e14;
+  --accent:#f07aa5;
+  --wfh:#6fd6ae; --wfh-bg:#173329; --code:#b4a0ff; --code-bg:#2a2245; --keys:#f07aa5; --keys-bg:#3d1d2b; --cozy:#f0b45a; --cozy-bg:#3a2a12;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18121a; --surface:#221a23; --ink:#f6eaf1; --muted:#b7a2b1; --line:#3a2d38; --key:#2a2029; --keyedge:#140e14;
+  --accent:#f07aa5;
+  --wfh:#6fd6ae; --wfh-bg:#173329; --code:#b4a0ff; --code-bg:#2a2245; --keys:#f07aa5; --keys-bg:#3d1d2b; --cozy:#f0b45a; --cozy-bg:#3a2a12;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--f-body);
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:28px 64px}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(28px,4.5vw,44px);font-weight:700;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:6px 0 0}
+.label{font:600 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line)}
+.tab{background:none;border:0;padding:10px 14px;font-weight:600;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab[aria-selected="true"]{color:var(--ink);border-color:var(--accent)}
+
+.week{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font-size:13px;font-weight:600;border:1px solid transparent}
+.p-wfh{background:var(--wfh-bg);color:var(--wfh)} .p-code{background:var(--code-bg);color:var(--code)}
+.p-keys{background:var(--keys-bg);color:var(--keys)} .p-cozy{background:var(--cozy-bg);color:var(--cozy)}
+.pill.filter{border-color:var(--line);background:var(--surface);color:var(--muted)}
+.pill.filter[aria-pressed="true"].f-wfh{background:var(--wfh-bg);color:var(--wfh);border-color:transparent}
+.pill.filter[aria-pressed="true"].f-code{background:var(--code-bg);color:var(--code);border-color:transparent}
+.pill.filter[aria-pressed="true"].f-keys{background:var(--keys-bg);color:var(--keys);border-color:transparent}
+.pill.filter[aria-pressed="true"].f-cozy{background:var(--cozy-bg);color:var(--cozy);border-color:transparent}
+.dot{width:8px;height:8px;border-radius:50%;background:currentColor}
+
+.main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+
+.monthbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.monthbar h2{font-size:26px}
+.nav{display:flex;gap:6px}
+.nav button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-size:18px}
+.nav button:disabled{opacity:.35;cursor:default}
+.months{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px;scrollbar-width:thin}
+.months button{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:6px 10px;font:600 12px var(--f-mono);color:var(--muted)}
+.months button[aria-current="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dow{text-align:center;font:600 11px var(--f-mono);color:var(--muted);letter-spacing:.06em;padding-bottom:4px}
+.day{min-height:92px;border-radius:10px;padding:6px 7px 9px;display:flex;flex-direction:column;gap:4px;text-align:left;
+  background:transparent;border:1px dashed var(--line);color:var(--muted);font-size:12px}
+.day .n{font:600 12px var(--f-mono)}
+.day.post{background:var(--key);border:1px solid var(--keyedge);border-bottom-width:4px;color:var(--ink);transition:transform .08s}
+.day.post:hover{transform:translateY(-1px)}
+.day.post:active{transform:translateY(2px);border-bottom-width:2px}
+.day.post .t{font-size:12px;line-height:1.3;font-weight:500;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.day .tag{align-self:flex-start;font:600 10px var(--f-mono);padding:2px 6px;border-radius:5px;letter-spacing:.04em}
+.day.sel{outline:2px solid var(--accent);outline-offset:1px}
+.day.dim{opacity:.3}
+.day.empty{border:0}
+.star{color:var(--accent)}
+@media (max-width:560px){.day{min-height:64px;padding:5px}.day.post .t{display:none}.day .tag{font-size:9px;padding:1px 4px}}
+
+.brief{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:18px;position:sticky;top:calc(env(safe-area-inset-top, 0px) + 16px);max-height:calc(100vh - 32px);overflow:auto}
+@media (max-width:900px){.brief{position:static;max-height:none}}
+.brief h3{font-size:25px;letter-spacing:-.01em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.meta .len{font:600 12px var(--f-mono);color:var(--muted)}
+.hero{font:700 11px var(--f-mono);letter-spacing:.06em;color:var(--accent);border:1px solid currentColor;border-radius:6px;padding:3px 7px}
+.sec{display:flex;flex-direction:column;gap:7px}
+.sec p{margin:0;max-width:65ch}
+ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
+.say{margin:0;padding:12px 14px;border-left:3px solid var(--accent);background:var(--key);border-radius:0 10px 10px 0;font-style:italic}
+.cards{display:flex;flex-direction:column;gap:6px}
+.card{display:flex;gap:10px;align-items:baseline;padding:8px 10px;border-radius:8px;background:var(--key)}
+.card .b{font:600 10px var(--f-mono);color:var(--muted);flex:none;width:46px}
+.card .x{font-weight:600;min-width:0;overflow-wrap:anywhere}
+.cap{padding:12px 14px;border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;gap:8px}
+.tags{font:500 13px var(--f-mono);color:var(--accent);overflow-wrap:anywhere}
+.copy{align-self:flex-start;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:7px 12px;font-weight:600;font-size:13px}
+.check{margin:0;padding-left:18px;color:var(--muted);font-size:13px}
+
+/* Playbook */
+.play{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.box h3{font-size:19px}
+.box ul,.box ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.goals{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+.goal{border-radius:10px;background:var(--key);border:1px solid var(--keyedge);border-bottom-width:3px;padding:8px;text-align:center}
+.goal b{display:block;font:700 18px var(--f-display)}
+.goal span{font:600 10px var(--f-mono);color:var(--muted);letter-spacing:.05em}
+.note{font-size:13px;color:var(--muted);margin:0}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom, 0px) + 20px);transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px;font-weight:600;font-size:13px}
+@media (prefers-reduced-motion:reduce){.day.post{transition:none}}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="label">@itsnanouu · Feb – Dec 2027</div>
+    <h1>Reel Calendar 2027</h1>
+    <p class="sub">191 short reels, 4 a week: WFH Monday, Code Wednesday, Keyboard Friday and Cozy Sunday. Tap a day to see the full brief.</p>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-cal" aria-selected="true">Calendar</button>
+    <button class="tab" role="tab" id="tab-play" aria-selected="false">Playbook</button>
+  </div>
+
+  <section id="view-cal">
+    <div class="week" id="filters" style="margin-bottom:16px"></div>
+    <div class="main">
+      <div>
+        <div class="months" id="months"></div>
+        <div class="monthbar">
+          <h2 id="mtitle">February 2027</h2>
+          <div class="nav"><button id="prev" aria-label="Previous month">‹</button><button id="next" aria-label="Next month">›</button></div>
+        </div>
+        <div class="grid" id="grid"></div>
+        <p class="note" style="margin-top:10px"><span class="star">★</span> = big video of the week. Put the most effort into these.</p>
+      </div>
+      <article class="brief" id="brief" aria-live="polite"><p class="note">Loading the plan…</p></article>
+    </div>
+  </section>
+
+  <section id="view-play" hidden>
+    <div class="play">
+      <div class="box">
+        <h3>Follower targets</h3>
+        <p class="note">These are stretch targets, not predictions. Going from 5K to 10K in one month almost never happens without one reel going viral. 15K by December is ambitious but realistic if you post all 4 every week.</p>
+        <div class="goals" id="goals"></div>
+      </div>
+      <div class="box">
+        <h3>The weekly rhythm</h3>
+        <ul>
+          <li><b>Monday · WFH Monday.</b> Relatable work-from-home life. Reaches people who don't care about keyboards.</li>
+          <li><b>Wednesday · Code Wednesday.</b> A 15-second lesson. Shows you're a coding tutor and brings in students (the "DM 'CODE'" call to action).</li>
+          <li><b>Friday · Keyboard Friday.</b> Builds and ASMR. Usually the ★ big video of the week.</li>
+          <li><b>Sunday · Cozy Sunday.</b> Resets, seasonal moments and engagement posts.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Every reel, every time</h3>
+        <ol>
+          <li><b>Hook in the first second.</b> Show the best moment first, with the first on-screen text line already showing.</li>
+          <li><b>Keep it 7–20 seconds.</b> Cut anything that doesn't move the video forward.</li>
+          <li><b>Turn on captions.</b> If you speak, tap Aa › Captions in the Instagram editor so people watching on mute can follow.</li>
+          <li><b>Balance the sound.</b> Keyboard or voice at 100%, music at 15–20%.</li>
+          <li><b>End with a question or a loop.</b> It brings comments and rewatches.</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h3>Music: how to pick it</h3>
+        <ul>
+          <li>Each brief gives a vibe and a search term. In the editor, tap <b>Audio</b> and search for it.</li>
+          <li>Prefer songs with a <b>↗ trending arrow</b>. They get extra reach while they're rising.</li>
+          <li>On ASMR reels use <b>original sound only</b>. The keyboard is the music.</li>
+          <li>If you switch to a Business account, some songs disappear. Stay on a Creator account to keep the full music library.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>When to post</h3>
+        <ul>
+          <li>Your biggest audience is in the US (30%), then the UK.</li>
+          <li>Post between <b>9am and 12pm New York time</b>, which is about 4–7pm in Cyprus.</li>
+          <li>Stay on your phone for 30 minutes after posting and reply to every comment.</li>
+          <li>Share every reel to your Story with a poll or question sticker.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Sunday review (5 minutes)</h3>
+        <ul>
+          <li>Check <b>shares and saves</b> for each reel. They matter more than likes.</li>
+          <li>If a reel beats your average, make a part 2 and swap it into next week's plan.</li>
+          <li>Reply to every "DM 'CODE'" or "comment 'LINK'" message. Those promises have to be kept.</li>
+          <li>Batch-film next week's 4 reels on Saturday.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const P = {wfh:{n:"WFH Monday",s:"WFH"},code:{n:"Code Wednesday",s:"CODE"},keys:{n:"Keyboard Friday",s:"KEYS"},cozy:{n:"Cozy Sunday",s:"COZY"}};
+const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const GOALS = [["Feb","5.6K"],["Mar","6.3K"],["Apr","7K"],["May","7.8K"],["Jun","8.6K"],["Jul","9.4K"],["Aug","10.2K"],["Sep","11K"],["Oct","12K"],["Nov","13.5K"],["Dec","15K"]];
+let byDate = {}, month = 1, sel = null, active = new Set(Object.keys(P));
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+$("goals").innerHTML = GOALS.map(([m,v]) => `<div class="goal"><b>${v}</b><span>${m.toUpperCase()}</span></div>`).join("");
+
+// tabs
+function showTab(play){
+  $("tab-cal").setAttribute("aria-selected", !play); $("tab-play").setAttribute("aria-selected", play);
+  $("view-cal").hidden = play; $("view-play").hidden = !play;
+}
+$("tab-cal").onclick = () => showTab(false);
+$("tab-play").onclick = () => showTab(true);
+
+// filters
+$("filters").innerHTML = Object.entries(P).map(([k,v]) =>
+  `<button class="pill filter f-${k}" data-k="${k}" aria-pressed="true"><span class="dot"></span>${v.n}</button>`).join("");
+$("filters").onclick = e => {
+  const b = e.target.closest("button"); if(!b) return;
+  const k = b.dataset.k;
+  active.has(k) ? active.delete(k) : active.add(k);
+  if(!active.size) active = new Set(Object.keys(P));
+  document.querySelectorAll("#filters button").forEach(x => x.setAttribute("aria-pressed", active.has(x.dataset.k)));
+  render();
+};
+
+// months
+$("months").innerHTML = MONTHS.slice(1).map((m,i) => `<button data-m="${i+1}">${m.slice(0,3)}</button>`).join("");
+$("months").onclick = e => { const b = e.target.closest("button"); if(b) go(+b.dataset.m); };
+$("prev").onclick = () => go(month-1);
+$("next").onclick = () => go(month+1);
+
+function go(m, pick=true){
+  month = Math.max(1, Math.min(11, m)); store.set("rc-month", month);
+  if(pick){ const first = Object.keys(byDate).find(d => +d.slice(5,7) === month+1); if(first) sel = first; }
+  render();
+}
+
+function render(){
+  $("mtitle").textContent = `${MONTHS[month]} 2027`;
+  $("prev").disabled = month <= 1; $("next").disabled = month >= 11;
+  document.querySelectorAll("#months button").forEach(b => b.setAttribute("aria-current", +b.dataset.m === month));
+  const first = new Date(2027, month, 1), days = new Date(2027, month+1, 0).getDate();
+  const off = (first.getDay() + 6) % 7;
+  let h = ["MON","TUE","WED","THU","FRI","SAT","SUN"].map(d => `<div class="dow">${d}</div>`).join("");
+  for(let i=0;i<off;i++) h += `<div class="day empty"></div>`;
+  for(let d=1; d<=days; d++){
+    const key = iso(new Date(2027, month, d)), r = byDate[key];
+    if(r){
+      const dim = active.has(r.pillar) ? "" : " dim";
+      h += `<button class="day post${dim}${sel===key?" sel":""}" data-d="${key}" aria-label="${d} ${MONTHS[month]}: ${esc(r.title)}">
+        <span class="n">${d} ${r.hero?'<span class="star">★</span>':""}</span>
+        <span class="tag p-${r.pillar}">${P[r.pillar].s}</span>
+        <span class="t">${esc(r.title)}</span></button>`;
+    } else h += `<div class="day"><span class="n">${d}</span></div>`;
+  }
+  $("grid").innerHTML = h;
+  renderBrief();
+}
+$("grid").onclick = e => {
+  const b = e.target.closest("button.day"); if(!b) return;
+  sel = b.dataset.d; render();
+  if(window.matchMedia("(max-width:900px)").matches) $("brief").scrollIntoView({behavior:"smooth", block:"start"});
+};
+
+function renderBrief(){
+  const r = byDate[sel]; if(!r) return;
+  const d = new Date(sel + "T12:00:00");
+  const dateTxt = d.toLocaleDateString("en-GB", {weekday:"long", day:"numeric", month:"long"});
+  const silent = /^No voiceover/i.test(r.say);
+  const beats = r.onscreen.map((t,i) => `<div class="card"><span class="b">${i===0?"HOOK":"TEXT "+(i+1)}</span><span class="x">${esc(t)}</span></div>`).join("");
+  $("brief").innerHTML = `
+    <div class="meta"><span class="label">${dateTxt}</span></div>
+    <div class="meta"><span class="pill p-${r.pillar}"><span class="dot"></span>${P[r.pillar].n}</span>
+      <span class="len">⏱ ${r.secs} sec</span>${r.hero?'<span class="hero">★ BIG VIDEO</span>':""}</div>
+    <h3>${esc(r.title)}</h3>
+    <div class="sec"><span class="label">The idea</span><p>${esc(r.concept)}</p></div>
+    <div class="sec"><span class="label">How to record it · shot by shot</span><ol class="shots">${r.shots.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>
+    <div class="sec"><span class="label">Music / sound</span><p>🎵 ${esc(r.audio)}</p></div>
+    <div class="sec"><span class="label">${silent?"Voiceover":"What to say (voiceover)"}</span>
+      ${silent?`<p>${esc(r.say)}</p>`:`<p class="say">“${esc(r.say)}”</p>`}</div>
+    <div class="sec"><span class="label">Text on the video, in order</span><div class="cards">${beats}</div></div>
+    <div class="sec"><span class="label">Caption + hashtags</span>
+      <div class="cap"><p>${esc(r.caption)}</p><div class="tags">${r.tags.map(esc).join(" ")}</div>
+      <button class="copy" id="copy">Copy caption</button></div></div>
+    <div class="sec"><span class="label">Before you post</span>
+      <ul class="check">${silent?"":"<li>Turn on auto captions (Aa › Captions)</li>"}<li>First second shows the best moment</li><li>Post 9am–12pm New York time</li><li>Share to your Story with a poll</li></ul></div>`;
+  $("copy").onclick = async () => {
+    const txt = `${r.caption}\n\n${r.tags.join(" ")}`;
+    try { await navigator.clipboard.writeText(txt); toast("Caption copied"); }
+    catch(e){ const p = document.querySelector(".cap p"); const rg = document.createRange(); rg.selectNodeContents(p.parentNode); const s = getSelection(); s.removeAllRanges(); s.addRange(rg); toast("Selected. Press copy on your keyboard"); }
+  };
+}
+function toast(t){ const el=$("toast"); el.textContent=t; el.hidden=false; clearTimeout(toast.t); toast.t=setTimeout(()=>el.hidden=true,1800); }
+
+fetch("plan.json").then(r => r.json()).then(list => {
+  list.forEach(r => byDate[r.date] = r);
+  const today = iso(new Date());
+  const saved = +store.get("rc-month");
+  if(byDate[today]) { sel = today; month = new Date().getMonth(); render(); }
+  else if(saved >= 1 && saved <= 11) go(saved);
+  else go(1);
+}).catch(() => { $("brief").innerHTML = `<p class="note">The plan couldn't load. Refresh the page to try again.</p>`; });
+</script>
+</body>
+</html>
