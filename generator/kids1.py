@@ -115,7 +115,7 @@ X = {
   '#pythonforkids #codingforkids #learntocode #stemforkids'),
 "2027-05-15": E('Robot parent game: no screens needed', 15,
   "Your kid gives 'robot commands' to a grown-up to walk from the sofa to the fridge. Only forward, left and right allowed.",
-  'Command cards on the desk: forward, turn left, turn right|Hand laying cards in a sequence|Walking shot from your view following the commands|Bumping gently into a wall (wrong command)|Reaching the fridge, thumbs up',
+  'Command cards on the desk: forward, turn left, turn right|Hand laying cards in a sequence|Phone propped on the floor, your feet following the commands|Bumping gently into a wall (wrong command)|Reaching the fridge, thumbs up',
   'Robot audio. Search "robot" or "beep boop"',
   "Your kid is the programmer, you're the robot. Wrong command? You walk into the wall. Now they debug.",
   'the robot parent game 🤖|forward|turn left|...bonk 😂|debug and try again',

@@ -29,7 +29,7 @@
 ],
 "2027-10-10": [
 "TOP: on the kitchen counter, arm 50 cm above the mixing bowl",
-"HAND: crouch to the oven window, hold steady on the loaf",
+"MACRO: phone propped at oven-window height 20 cm away, loaf in frame",
 "TOP: kitchen counter, loaf on a board, knife slicing from the right",
 "SIDE: desk height, 40 cm away, slice on a plate by the keyboard"
 ],
@@ -50,9 +50,9 @@
 "MACRO: 10 cm from the keycaps in the dark, hold still for the glow"
 ],
 "2027-10-17": [
-"HAND: walking shot at chest height, path ahead with leaves",
-"HAND: crouch low, phone 20 cm from the leaves on the ground",
-"HAND: follow your hand opening the front door",
+"WIDE: phone on a mini tripod at the side of the path, you walking through the leaves",
+"MACRO: phone propped on the ground 20 cm from the leaves",
+"SIDE: tripod 1 m from the front door at handle height, your hand opening it",
 "WIDE: tripod in the corner, you sitting down at the desk"
 ],
 "2027-10-18": [
@@ -74,7 +74,7 @@
 "2027-10-24": [
 "TOP: arm 50 cm up, cutting paper bats on the mat",
 "TOP: same arm, mini ghosts lined up across the frame",
-"HAND: follow your hand placing the decor on the shelf and monitor"
+"WIDE: tripod 1 m back at desk height, shelf and monitor in frame as you place the decor"
 ],
 "2027-10-25": [
 "SCREEN: record the video call app as the camera turns on",
@@ -165,7 +165,7 @@
 "2027-11-22": [
 "WIDE: tripod at the window, rainy street, cozy desk in the corner",
 "SIDE: desk height, 40 cm away, pet next to the keyboard",
-"HAND: tilt down from your face to the sweatpants",
+"FRONT: tripod 2 m away at chest height, top in frame; second clip at hip height showing the sweatpants",
 "TOP: arm 50 cm up, lunch plate next to the keyboard"
 ],
 "2027-11-24": [
@@ -186,7 +186,7 @@
 ],
 "2027-11-29": [
 "WIDE: tripod 1.5 m back, locked, desk before",
-"HAND: follow your hands adding the decor",
+"TOP: phone on an overhead arm above the desk, hands adding the decor",
 "WIDE: same locked tripod as shot 1, desk after"
 ]
 }

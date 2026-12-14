@@ -1,6 +1,15 @@
 import json, sys, datetime as dt
 sys.path.insert(0, '.')
-import d1, d2, d3, d4, x1, x2, x3, x4, kids1, kids2, cozy1, cozy2
+import re as _re
+import d1, d2, d3, d4, x1, x2, x3, x4, kids1, kids2, cozy1, cozy2, mon1, mon2
+MON = {**mon1.X, **mon2.X}  # WFH Routine Monday, Mar-Dec: replaces the old Monday briefs
+EMO = _re.compile('[\U0001F000-\U0001FAFF\u2300-\u23FF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]')
+CODE = _re.compile(r'[()\[\]{}=;<>`"]|\w\.\w')
+def style(e):
+    # house style: main reels are 15 s; on-screen text is lowercase with no emoji (code lines keep their case)
+    if e['pillar'] != 'cozy': e['secs'] = 15
+    lines = [' '.join(EMO.sub('', l).split()) for l in e['onscreen']]
+    e['onscreen'] = [l if CODE.search(l) else l.lower() for l in lines if l]
 from patches import P
 weeks = d1.WEEKS + d2.WEEKS + d3.WEEKS + d4.WEEKS
 slots = [(0,'wfh'),(2,'code'),(4,'keys'),(6,'cozy')]
@@ -14,8 +23,12 @@ for wi, w in enumerate(weeks):
     for si, e in enumerate(w):
         if si == 3: continue  # Sundays are free (old Cozy Sunday briefs kept in d1-d4, not published)
         d = mon + dt.timedelta(days=slots[si][0])
+        if d.isoformat() in MON:
+            e = MON.pop(d.isoformat()); e['date'] = d.isoformat(); e['pillar'] = 'wfh'
+            if len(e['tags']) != 4: probs.append((e['date'], 'tags', e['tags']))
+            style(e); out.append(e); continue
         e['date'] = d.isoformat(); e['pillar'] = e['pillar'] or slots[si][1]
-        check(e); out.append(e)
+        check(e); style(e); out.append(e)
 extra = {**x1.X, **x2.X, **x3.X, **x4.X, **kids1.X, **kids2.X, **cozy1.X, **cozy2.X}
 d = start
 while d <= dt.date(2027,12,31):
@@ -24,8 +37,9 @@ while d <= dt.date(2027,12,31):
         if k not in extra: probs.append((k, 'missing'))
         else:
             e = extra.pop(k); e['date'] = k; e['pillar'] = e['pillar'] or xslot[d.weekday()]
-            check(e); out.append(e)
+            check(e); style(e); out.append(e)
     d += dt.timedelta(days=1)
+for k in MON: probs.append((k, 'not a Monday'))
 for k in extra: probs.append((k, 'not a Tue/Thu/Sat'))
 out.sort(key=lambda e: e['date'])
 titles = [e['title'].lower() for e in out]

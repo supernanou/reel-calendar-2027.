@@ -30,10 +30,10 @@
 "SCREEN: same recording, hold on the final WPM for 2 seconds"
 ],
 "2027-04-11": [
-"HAND: crouch under the desk, slow move across the cable mess",
+"WIDE: phone propped on the floor under the desk, cable mess in frame",
 "TOP: arm 50 cm up, ties and tray laid out on the desk",
-"HAND: under the desk, follow your hands routing cables",
-"HAND: under the desk, slow steady pan left to right"
+"MACRO: phone propped on the floor under the desk 40 cm away, hands routing cables",
+"WIDE: phone propped on the floor under the desk, tidy cables in frame"
 ],
 "2027-04-12": [
 "FRONT: tripod at eye level, 1 m away, chest-up like a webcam",
@@ -66,7 +66,7 @@
 "WIDE: same side spot, sitting tall with screen at eye level"
 ],
 "2027-04-21": [
-"HAND: slow pan along the plant shelf at shelf height",
+"SIDE: tripod 1 m back at shelf height, angled along the plant shelf",
 "SCREEN: editor at 150%, type the list",
 "SCREEN: same window, add the print line",
 "SCREEN: same window, run it and show the output"
@@ -103,11 +103,11 @@
 "TOP: on the kitchen counter, 50 cm above the pot",
 "TOP: same spot, lift the eggs out with a spoon",
 "MACRO: 15 cm from the egg, cloth polishing",
-"HAND: 30 cm from two eggs, follow the tap"
+"MACRO: phone propped 30 cm from the two eggs at egg height, catch the tap"
 ],
 "2027-05-03": [
 "WIDE: tripod 2 m back in the bedroom, full body",
-"HAND: walk to the window, open it, light on your face",
+"SIDE: tripod beside the window at face height, you opening it, light on your face",
 "TOP: arm 50 cm up at the desk, notebook and pen",
 "SIDE: keycap height, 30 cm left, start typing"
 ],
@@ -122,7 +122,7 @@
 "TOP: same spot, hands picking keycaps",
 "TOP: same spot, speed it up in editing",
 "TOP: same spot, wrap the box",
-"HAND: 1 m away, film the handover at chest height"
+"SIDE: tripod 1 m away at chest height, handover in frame"
 ],
 "2027-05-09": [
 "OTS: tripod behind the chair, them and the screen in frame",
@@ -150,7 +150,7 @@
 ],
 "2027-05-16": [
 "WIDE: tripod 1.5 m back, all plants in frame",
-"HAND: 40 cm away, follow the watering can",
+"SIDE: phone propped 40 cm from the plants at pot height, watering can in frame",
 "MACRO: 10 cm from the leaves, tap to focus",
 "WIDE: same spot as shot 1, names added in editing"
 ],
@@ -204,7 +204,7 @@
 ],
 "2027-05-31": [
 "SIDE: desk height, 40 cm away, the fan blowing",
-"HAND: by the window, curtains blowing in the breeze",
+"WIDE: tripod 1 m from the window, curtains blowing in the breeze",
 "MACRO: 15 cm from the glass, condensation in focus",
 "TOP: arm 50 cm up, smooth the mat",
 "WIDE: tripod 2 m back, whole desk"

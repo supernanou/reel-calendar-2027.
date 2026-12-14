@@ -18,10 +18,10 @@
 "FRONT: eye-level at the desk, chest-up, sipping the coffee"
 ],
 "2027-06-07": [
-"HAND: follow yourself carrying the laptop onto the balcony",
+"WIDE: tripod on the balcony facing the door, you carrying the laptop out",
 "OTS: tripod behind your chair outside, show the glare on screen",
 "WIDE: tripod in the balcony corner, whole table with papers flying",
-"HAND: walk behind yourself back inside to the desk"
+"WIDE: tripod in the room facing the balcony door, you walking back in to the desk"
 ],
 "2027-06-09": [
 "FRONT: eye-level tripod, chest-up, holding the restaurant toy",
@@ -40,7 +40,7 @@
 "WIDE: tripod 2 m back, sofa and screen with popcorn in frame",
 "WIDE: same tripod spot, you reading on the sofa",
 "TOP: arm 50 cm up, keyboard kit parts laid out",
-"HAND: hold the phone at chest height, iced coffee on the balcony"
+"MACRO: phone propped on the balcony table 30 cm from the iced coffee"
 ],
 "2027-06-14": [
 "SIDE: drawer height, 40 cm to the side, drawer sliding open",
@@ -113,17 +113,17 @@
 "TOP: arm 50 cm up, fan in the middle of the desk",
 "TOP: same overhead framing, cold towel in the centre",
 "TOP: same framing, glass of ice water next to the keyboard",
-"HAND: phone at chest height, quick shot of your light outfit",
+"FRONT: tripod 2 m away at chest height, full outfit in frame",
 "WIDE: tripod 2 m back, closing the curtains behind the desk"
 ],
 "2027-07-07": [
-"HAND: phone inside the fridge door, looking out at your confused face",
+"FRONT: phone propped on a fridge shelf facing out, your confused face in frame",
 "SCREEN: editor zoomed to 150%, typing import random",
 "SCREEN: same view, typing the print line",
 "SCREEN: run it, then FRONT-style cut of you eating at the desk"
 ],
 "2027-07-09": [
-"HAND: phone at chest height, tiny board in your hand",
+"FRONT: tripod 1 m away at chest height, tiny board in your hand",
 "SIDE: keycap height, 30 cm left, tilted 45°, typing",
 "OTS: tripod behind your chair, screen showing typos",
 "FRONT: eye-level tripod, chest-up, giving your verdict"
@@ -184,7 +184,7 @@
 ],
 "2027-07-26": [
 "FRONT: eye-level at home, chest-up, hoodie and coffee",
-"HAND: phone at chest height at a bus stop or busy street",
+"WIDE: phone on a mini tripod on a bench or wall at a bus stop or busy street",
 "FRONT: home clips face-on, street clips handheld, same height",
 "FRONT: same home framing, saying 'team home'"
 ],

@@ -1,6 +1,6 @@
 {
 "2027-02-01": [
-"HAND: stand behind the desk chair, film the curtains opening toward the window",
+"WIDE: tripod behind the desk chair at chest height, curtains opening toward the window",
 "MACRO: phone 15 cm from the mug at handle height, catch the pour",
 "MACRO: phone at plant height, 20 cm away, mist drifting across the frame",
 "SIDE: phone on the desk 40 cm from the lamp, lamp and keyboard in frame",
@@ -31,7 +31,7 @@
 "MACRO: 15 cm from the laptop, phone clock in frame as the lid closes",
 "TOP: on the kitchen counter, arm 50 cm up, plate in the centre",
 "SIDE: phone on the table, 40 cm away, plate and your hands in frame",
-"HAND: walk to the window or balcony, film the door opening",
+"WIDE: tripod 1.5 m from the balcony door at chest height, you opening the door",
 "SIDE: phone at keycap height, 30 cm left of the keyboard, tilted 45°"
 ],
 "2027-02-10": [
@@ -84,7 +84,7 @@
 "TOP: arm 50 cm up, mat rolling out across the frame",
 "MACRO: phone 15 cm from the mug on the warmer",
 "SIDE: phone 40 cm away at desk height, plant in the corner of frame",
-"HAND: film the cushion going onto the chair from standing height",
+"SIDE: tripod 1 m from the chair at seat height, cushion going onto the chair",
 "WIDE: tripod 2 m back, whole cozy desk"
 ],
 "2027-02-24": [
@@ -104,7 +104,7 @@
 ],
 "2027-03-01": [
 "WIDE: tripod 2 m back, whole winter desk, tape the spot",
-"HAND: follow your arms carrying blankets off the desk",
+"WIDE: tripod 1.5 m back at desk height, you carrying the blankets off the desk",
 "SIDE: phone on the desk 40 cm away, vase in frame as flowers go in",
 "TOP: arm 50 cm up, pastel mat rolling out",
 "WIDE: same taped tripod spot, spring desk in sunlight"
@@ -125,7 +125,7 @@
 "WIDE: tripod 1.5 m in front of the shelf, whole shelf in frame",
 "WIDE: same tripod, hands rearranging plants",
 "MACRO: phone 20 cm from the lucky cat and new plant",
-"HAND: slow pan along the shelf at shelf height, 1 m back"
+"SIDE: tripod 1 m back at shelf height, angled along the shelf"
 ],
 "2027-03-08": [
 "MACRO: phone 15 cm from the mug, steam and morning light",
@@ -192,8 +192,8 @@
 "SCREEN: same recording, git log on screen"
 ],
 "2027-03-26": [
-"HAND: start in the doorway at chest height, walk slowly to the desk",
-"HAND: slow pan across the desk from left to right, 1 m back",
+"WIDE: tripod in the doorway at chest height, you walking to the desk",
+"WIDE: tripod 1 m back at desk height, whole desk in frame (slow tripod pan left to right if you like)",
 "MACRO: phone 15 cm from each item: keyboard, mug, lamp, shelf",
 "WIDE: tripod 2 m back, all lights on, whole desk"
 ],
@@ -209,7 +209,7 @@
 "WIDE: tripod 2 m back, quick cuts in the same hoodie"
 ],
 "2027-03-31": [
-"HAND: film the window from your chair, weather in frame",
+"WIDE: tripod beside your chair at eye height, window and weather in frame",
 "SCREEN: record VS Code at 150%, typing the if line",
 "SCREEN: same recording, typing the print line",
 "SCREEN: same recording, typing the else line"
