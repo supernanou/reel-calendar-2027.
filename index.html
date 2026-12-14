@@ -14,6 +14,7 @@
   --bg:#fbf6f8; --surface:#ffffff; --ink:#2b1f29; --muted:#7b6a77; --line:#eddfe6; --key:#f4eaef; --keyedge:#dcc8d2;
   --accent:#c93a6f;
   --wfh:#1f7f62; --wfh-bg:#ddf2e9; --code:#6a4fc9; --code-bg:#ece6fb; --keys:#c93a6f; --keys-bg:#fbe2ec; --cozy:#a4640c; --cozy-bg:#fbedd5;
+  --diy:#2a64a8; --diy-bg:#deeafa; --cook:#b4461c; --cook-bg:#fde3d5; --trend:#5f6e0f; --trend-bg:#ecf1cd;
   --f-display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
   --f-body:"DM Sans", system-ui, -apple-system, sans-serif;
   --f-mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
@@ -22,11 +23,13 @@
   --bg:#18121a; --surface:#221a23; --ink:#f6eaf1; --muted:#b7a2b1; --line:#3a2d38; --key:#2a2029; --keyedge:#140e14;
   --accent:#f07aa5;
   --wfh:#6fd6ae; --wfh-bg:#173329; --code:#b4a0ff; --code-bg:#2a2245; --keys:#f07aa5; --keys-bg:#3d1d2b; --cozy:#f0b45a; --cozy-bg:#3a2a12;
+  --diy:#8fbcf0; --diy-bg:#1b2a3d; --cook:#f5997a; --cook-bg:#3d2218; --trend:#cfe07a; --trend-bg:#2b3012;
   color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#18121a; --surface:#221a23; --ink:#f6eaf1; --muted:#b7a2b1; --line:#3a2d38; --key:#2a2029; --keyedge:#140e14;
   --accent:#f07aa5;
   --wfh:#6fd6ae; --wfh-bg:#173329; --code:#b4a0ff; --code-bg:#2a2245; --keys:#f07aa5; --keys-bg:#3d1d2b; --cozy:#f0b45a; --cozy-bg:#3a2a12;
+  --diy:#8fbcf0; --diy-bg:#1b2a3d; --cook:#f5997a; --cook-bg:#3d2218; --trend:#cfe07a; --trend-bg:#2b3012;
   color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--f-body);
@@ -47,11 +50,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 .pill{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font-size:13px;font-weight:600;border:1px solid transparent}
 .p-wfh{background:var(--wfh-bg);color:var(--wfh)} .p-code{background:var(--code-bg);color:var(--code)}
 .p-keys{background:var(--keys-bg);color:var(--keys)} .p-cozy{background:var(--cozy-bg);color:var(--cozy)}
+.p-diy{background:var(--diy-bg);color:var(--diy)} .p-cook{background:var(--cook-bg);color:var(--cook)} .p-trend{background:var(--trend-bg);color:var(--trend)}
 .pill.filter{border-color:var(--line);background:var(--surface);color:var(--muted)}
 .pill.filter[aria-pressed="true"].f-wfh{background:var(--wfh-bg);color:var(--wfh);border-color:transparent}
 .pill.filter[aria-pressed="true"].f-code{background:var(--code-bg);color:var(--code);border-color:transparent}
 .pill.filter[aria-pressed="true"].f-keys{background:var(--keys-bg);color:var(--keys);border-color:transparent}
 .pill.filter[aria-pressed="true"].f-cozy{background:var(--cozy-bg);color:var(--cozy);border-color:transparent}
+.pill.filter[aria-pressed="true"].f-diy{background:var(--diy-bg);color:var(--diy);border-color:transparent}
+.pill.filter[aria-pressed="true"].f-cook{background:var(--cook-bg);color:var(--cook);border-color:transparent}
+.pill.filter[aria-pressed="true"].f-trend{background:var(--trend-bg);color:var(--trend);border-color:transparent}
 .dot{width:8px;height:8px;border-radius:50%;background:currentColor}
 
 .main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
@@ -121,7 +128,7 @@ ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
   <header>
     <div class="label">@itsnanouu · Feb – Dec 2027</div>
     <h1>Reel Calendar 2027</h1>
-    <p class="sub">191 short reels, 4 a week: WFH Monday, Code Wednesday, Keyboard Friday and Cozy Sunday. Tap a day to see the full brief.</p>
+    <p class="sub">334 short reels, one for every day: 4 main reels a week (WFH Monday, Code Wednesday, Keyboard Friday, Cozy Sunday) plus 3 lighter bonus reels (Desk DIY Tuesday, Desk Kitchen Thursday, Trend Saturday). Tap a day to see the full brief.</p>
   </header>
 
   <div class="tabs" role="tablist">
@@ -149,7 +156,7 @@ ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
     <div class="play">
       <div class="box">
         <h3>Follower targets</h3>
-        <p class="note">These are stretch targets, not predictions. Going from 5K to 10K in one month almost never happens without one reel going viral. 15K by December is ambitious but realistic if you post all 4 every week.</p>
+        <p class="note">These are stretch targets, not predictions. Going from 5K to 10K in one month almost never happens without one reel going viral. 15K by December is ambitious but realistic if you post all 4 main reels every week. The 3 bonus reels push it further.</p>
         <div class="goals" id="goals"></div>
       </div>
       <div class="box">
@@ -159,6 +166,10 @@ ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
           <li><b>Wednesday · Code Wednesday.</b> A 15-second lesson. Shows you're a coding tutor and brings in students (the "DM 'CODE'" call to action).</li>
           <li><b>Friday · Keyboard Friday.</b> Builds and ASMR. Usually the ★ big video of the week.</li>
           <li><b>Sunday · Cozy Sunday.</b> Resets, seasonal moments and engagement posts.</li>
+          <li><b>Tuesday · Desk DIY Tuesday.</b> Bonus: small, cheap DIY projects for the desk. Very saveable.</li>
+          <li><b>Thursday · Desk Kitchen Thursday.</b> Bonus: quick WFH food and drinks. Reaches the cooking crowd.</li>
+          <li><b>Saturday · Trend Saturday.</b> Bonus: 7–12 second trend, POV and meme reels with trending audio. Lowest effort, widest reach.</li>
+          <li><b>Busy week?</b> Skip the bonus reels first. The 4 main reels are the ones that matter.</li>
         </ul>
       </div>
       <div class="box">
@@ -195,7 +206,7 @@ ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
           <li>Check <b>shares and saves</b> for each reel. They matter more than likes.</li>
           <li>If a reel beats your average, make a part 2 and swap it into next week's plan.</li>
           <li>Reply to every "DM 'CODE'" or "comment 'LINK'" message. Those promises have to be kept.</li>
-          <li>Batch-film next week's 4 reels on Saturday.</li>
+          <li>Batch-film next week's 4 main reels on Saturday. Bonus reels can be filmed in the moment.</li>
         </ul>
       </div>
     </div>
@@ -204,7 +215,7 @@ ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
 <div class="toast" id="toast" hidden></div>
 
 <script>
-const P = {wfh:{n:"WFH Monday",s:"WFH"},code:{n:"Code Wednesday",s:"CODE"},keys:{n:"Keyboard Friday",s:"KEYS"},cozy:{n:"Cozy Sunday",s:"COZY"}};
+const P = {wfh:{n:"WFH Monday",s:"WFH"},code:{n:"Code Wednesday",s:"CODE"},keys:{n:"Keyboard Friday",s:"KEYS"},cozy:{n:"Cozy Sunday",s:"COZY"},diy:{n:"Desk DIY Tuesday",s:"DIY"},cook:{n:"Desk Kitchen Thursday",s:"COOK"},trend:{n:"Trend Saturday",s:"TREND"}};
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const GOALS = [["Feb","5.6K"],["Mar","6.3K"],["Apr","7K"],["May","7.8K"],["Jun","8.6K"],["Jul","9.4K"],["Aug","10.2K"],["Sep","11K"],["Oct","12K"],["Nov","13.5K"],["Dec","15K"]];
 let byDate = {}, month = 1, sel = null, active = new Set(Object.keys(P));
