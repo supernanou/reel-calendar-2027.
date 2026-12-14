@@ -46,3 +46,11 @@ for e in out:
 print(len(cam), 'camera entries')
 import os
 json.dump(out, open('../plan.tmp','w'), ensure_ascii=False, separators=(',',':')); os.replace('../plan.tmp','../plan.json')
+
+# embed the plan in the page so page and data always match
+import re
+h = open('../index.html').read()
+data = json.dumps(out, ensure_ascii=False, separators=(',',':')).replace('</', '<\\/')
+h = re.sub(r'/\*PLAN\*/.*?/\*ENDPLAN\*/', lambda m: '/*PLAN*/' + data + '/*ENDPLAN*/', h, flags=re.S)
+open('../index.html','w').write(h)
+print('embedded in index.html')
