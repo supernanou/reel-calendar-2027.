@@ -1,10 +1,10 @@
 import json, sys, datetime as dt
 sys.path.insert(0, '.')
-import d1, d2, d3, d4, x1, x2, x3, x4
+import d1, d2, d3, d4, x1, x2, x3, x4, kids1, kids2
 from patches import P
 weeks = d1.WEEKS + d2.WEEKS + d3.WEEKS + d4.WEEKS
 slots = [(0,'wfh'),(2,'code'),(4,'keys'),(6,'cozy')]
-xslot = {3:'wfh', 5:'trend'}  # Thu, Sat (Tuesdays are free)
+xslot = {3:'wfh', 5:'kids'}  # Thu, Sat. Tuesdays and Sundays are free
 start = dt.date(2027,2,1); out=[]; probs=[]
 def check(e):
     if len(e['tags']) != 4: probs.append((e['date'], 'tags', e['tags']))
@@ -12,10 +12,11 @@ def check(e):
 for wi, w in enumerate(weeks):
     mon = start + dt.timedelta(days=7*wi)
     for si, e in enumerate(w):
+        if si == 3: continue  # Sundays are free (old Cozy Sunday briefs kept in d1-d4, not published)
         d = mon + dt.timedelta(days=slots[si][0])
         e['date'] = d.isoformat(); e['pillar'] = e['pillar'] or slots[si][1]
         check(e); out.append(e)
-extra = {**x1.X, **x2.X, **x3.X, **x4.X}
+extra = {**x1.X, **x2.X, **x3.X, **x4.X, **kids1.X, **kids2.X}
 d = start
 while d <= dt.date(2027,12,31):
     if d.weekday() in xslot:

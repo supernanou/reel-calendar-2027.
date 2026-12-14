@@ -307,6 +307,6 @@ E("2027 recap: thank you", 15,
   "This year, we grew from five thousand to ___ . Thank you.",
   "2027 recap 💗|5K → ___|thank you",
   "Thank you for this year 💗 See you in 2028.",
-  "#2027recap #thankyou #contentcreator #newyear", pillar="cozy", hero=True),
+  "#2027recap #thankyou #contentcreator #newyear", pillar=None, hero=True),
 ],
 ]
