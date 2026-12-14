@@ -4,7 +4,7 @@ import d1, d2, d3, d4, x1, x2, x3, x4
 from patches import P
 weeks = d1.WEEKS + d2.WEEKS + d3.WEEKS + d4.WEEKS
 slots = [(0,'wfh'),(2,'code'),(4,'keys'),(6,'cozy')]
-xslot = {1:'diy', 3:'wfh', 5:'trend'}  # Tue, Thu, Sat
+xslot = {3:'wfh', 5:'trend'}  # Thu, Sat (Tuesdays are free)
 start = dt.date(2027,2,1); out=[]; probs=[]
 def check(e):
     if len(e['tags']) != 4: probs.append((e['date'], 'tags', e['tags']))

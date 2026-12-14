@@ -22,13 +22,6 @@
 "SIDE: desk height, 40 cm away, ghost light in front, keyboard behind",
 "WIDE: tripod 2 m back, whole desk with all the subtle decor"
 ],
-"2027-10-05": [
-"TOP: arm 50 cm up, pink card stock centered on the mat",
-"TOP: same arm, card fills most of the frame while you draw",
-"TOP: same arm, your hand writing at the bottom of the card",
-"MACRO: 10 cm above the card, slow move along the message",
-"SIDE: desk height, 40 cm away, card standing up next to the laptop"
-],
 "2027-10-06": [
 "SCREEN: record the browser at 150% zoom, cursor on the Fork button",
 "SCREEN: same recording, file open in the editor, edit highlighted",
@@ -58,12 +51,6 @@
 "WIDE: same spot, add the fairy lights and LED strip",
 "SIDE: desk height, 40 cm away, warm glow across the keyboard"
 ],
-"2027-10-12": [
-"TOP: arm 50 cm up, card strip and scissors centered",
-"TOP: same arm, close enough to read the handwriting",
-"TOP: same arm, tassel tied on at the top of the strip",
-"SIDE: desk height, 30 cm away, bookmark sliding into the book"
-],
 "2027-10-13": [
 "FRONT: tripod behind the monitor at eye level, chest-up, talking",
 "SCREEN: record the portrait image full screen with a slow zoom",
@@ -92,13 +79,6 @@
 "OTS: tripod behind the chair, pet 'typing' with the screen behind",
 "MACRO: 15 cm away, hand giving the treat"
 ],
-"2027-10-19": [
-"TOP: arm 50 cm up, white felt and scissors centered",
-"TOP: same arm, close in on the ghost while you draw faces",
-"TOP: same arm, pink blush dot added",
-"HAND: follow your hand placing ghosts around the desk",
-"WIDE: tripod 1.5 m back, fairy lights on, ghosts everywhere"
-],
 "2027-10-20": [
 "SCREEN: record the browser at 150% zoom, finished pumpkin",
 "SCREEN: speed up the editor recording of the CSS typing",
@@ -123,13 +103,6 @@
 "SCREEN: record the video call app as the camera turns on",
 "SCREEN: chat popup 'quick call?' appearing in the corner",
 "FRONT: tripod behind the monitor, horrified face as the Wi-Fi icon drops"
-],
-"2027-10-26": [
-"TOP: arm 50 cm up, white keycaps lined up in rows",
-"MACRO: 10 cm from the keycap, fine brush painting a pumpkin",
-"TOP: same arm as shot 1, painted keycaps drying",
-"TOP: same arm, clear coat brushed on",
-"SIDE: phone at keycap height, 30 cm left, typing on the new caps"
 ],
 "2027-10-27": [
 "SCREEN: record the terminal at 150% zoom, red error 1 full screen",
@@ -159,12 +132,6 @@
 "SIDE: desk height, 40 cm away, warm lights switching on",
 "MACRO: 15 cm from the mug, steam rising"
 ],
-"2027-11-02": [
-"TOP: arm 50 cm up, jar and cinnamon sticks centered",
-"TOP: same arm, close enough to see each stick glued on",
-"MACRO: 15 cm from the jar, twine bow being tied",
-"SIDE: desk height, 40 cm away, lit candle next to the pink keyboard"
-],
 "2027-11-03": [
 "SCREEN: record the editor at 150% zoom, countdown output shown",
 "OTS: tripod behind the chair, typing the import line",
@@ -191,13 +158,6 @@
 "TOP: arm 50 cm up, gift lumps under the blanket",
 "MACRO: 15 cm away, defocused, lifting the blanket corner",
 "FRONT: tripod behind the monitor, chest-up, raised eyebrow"
-],
-"2027-11-09": [
-"TOP: arm 50 cm up, felt sheets and scissors on the mat",
-"TOP: same arm, cutting the keycap shapes",
-"TOP: same arm, felt letters glued on",
-"MACRO: 15 cm away, ribbon loop being threaded",
-"WIDE: tripod 1.5 m back, ornaments spelling COZY on the shelf"
 ],
 "2027-11-10": [
 "FRONT: tripod behind the monitor, eye level, chest-up",
@@ -230,13 +190,6 @@
 "MACRO: 15 cm from the tea mug, steam rising",
 "MACRO: same distance, hand warmer in your palm"
 ],
-"2027-11-16": [
-"TOP: arm 50 cm up, paper bags and number stickers spread out",
-"TOP: same arm, filling the bags",
-"HAND: follow along the string as you peg the bags",
-"WIDE: tripod 1.5 m back, string hung above the desk",
-"WIDE: same spot, fairy lights on"
-],
 "2027-11-17": [
 "SCREEN: record the console at 150% zoom, data showing",
 "OTS: tripod behind the chair, typing the fetch line",
@@ -262,13 +215,6 @@
 "SIDE: desk height, 40 cm away, pet next to the keyboard",
 "HAND: tilt down from your face to the sweatpants",
 "TOP: arm 50 cm up, lunch plate next to the keyboard"
-],
-"2027-11-23": [
-"TOP: arm 50 cm up, flattened keycap boxes piled up",
-"TOP: same arm, cutting tag shapes",
-"TOP: same arm, hole punch and ribbon",
-"MACRO: 15 cm away, pink pen writing a name",
-"TOP: same arm, tags on wrapped gifts"
 ],
 "2027-11-24": [
 "SCREEN: record the terminal at 150% zoom, gratitude message shown",
@@ -297,12 +243,5 @@
 "WIDE: tripod 1.5 m back, locked, desk before",
 "HAND: follow your hands adding the decor",
 "WIDE: same locked tripod as shot 1, desk after"
-],
-"2027-11-30": [
-"TOP: arm 50 cm up, supplies spread across the desk",
-"TOP: same arm, packing a pouch",
-"MACRO: 15 cm away, handwritten note going in",
-"SIDE: desk height, 40 cm away, stack of finished kits",
-"SIDE: same spot, hold still so text can go on top"
 ]
 }

@@ -1,6 +1,6 @@
 # Reel Calendar 2027
 
-A clickable content calendar for @itsnanouu: 334 short Instagram reels, one for every day from Feb 1 to Dec 31, 2027: 4 main reels a week (WFH Monday, Code Wednesday, Keyboard Friday, Cozy Sunday) plus 3 bonus reels (Desk DIY Tuesday, WFH Thursday, Trend Saturday).
+A clickable content calendar for @itsnanouu: 286 short Instagram reels from Feb 1 to Dec 31, 2027, 6 a week with Tuesdays free: 4 main reels (WFH Monday, Code Wednesday, Keyboard Friday, Cozy Sunday) plus 2 bonus reels (WFH Thursday, Trend Saturday).
 
 Each day has the idea, a shot list with camera placement for every shot, music, voiceover, on-screen text, caption and 4 hashtags.
 

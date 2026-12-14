@@ -13,15 +13,6 @@ X = {
   "#orthodoxeaster #pascha #wfhlife #pov"),
 
 # May 4 Tue (May the 4th)
-"2027-05-04": E("DIY glowing space keycap", 15,
-  "For May the 4th: fill a clear keycap with tiny glitter stars and a drop of resin so it looks like a mini galaxy. No brands, just space vibes.",
-  "Clear blank keycap on the desk|Dropping in dark blue glitter and tiny stars|Filling with a drop of UV resin|Curing it under a small UV lamp|Pressing it onto the keyboard and typing",
-  "Space-y synth trending audio. Search \"space ambient\"",
-  "May the fourth be with you. I made a tiny galaxy for my keyboard.",
-  "I made a galaxy keycap ✨|glitter + stars|a drop of resin|may the 4th be with you 🌌",
-  "May the 4th be with your keyboard 🌌 Would you put this on your esc key?",
-  "#maythe4th #diykeycap #resinart #mechanicalkeyboard"),
-
 # May 6 Thu (Teacher Appreciation Week)
 "2027-05-06": E("My tutor desk must-haves", 12,
   "Teacher Appreciation Week. The four things on your desk that make every lesson easier: whiteboard, second screen, good mic, snack.",
@@ -41,14 +32,6 @@ X = {
   'Teacher Appreciation Week 🍎 Tag a teacher who changed things for you.',
   '#teacherappreciation #codingtutor #womenintech #thankyouteacher'),
 # May 11 Tue
-"2027-05-11": E('DIY tiered snack tray from thrifted plates', 12,
-  'Glue two thrifted plates and a candle holder into a little tiered tray for snacks or desk bits.',
-  'Two mismatched plates and a candle holder|Gluing the candle holder to the big plate|Adding the small plate on top|Filling it with snacks and keycaps|Tray on the desk',
-  'Upbeat DIY audio. Search "thrift flip"',
-  'Thrift store plates, one glue gun, and my desk has a snack tower.',
-  'thrifted plates → snack tower 🍪|glue|stack|fill it',
-  'Thrift flips are my favourite. Snacks or keycaps on yours? 🍪',
-  '#thriftflip #diy #deskdecor #upcycle'),
 # May 13 Thu
 "2027-05-13": E("Batch your tasks: my Thursday power hour", 12,
   "One hour for all the small boring tasks: emails, invoices, replies. Show the list shrinking fast.",
@@ -69,15 +52,6 @@ X = {
   "#keyboardmemes #mechanicalkeyboard #pov #keyboardasmr"),
 
 # May 18 Tue
-"2027-05-18": E("DIY cable clips from clay", 12,
-  "Make little cloud and heart cable holders from air-dry clay to keep cables on the desk edge.",
-  "Tangled cables falling behind the desk|Shaping clay into clouds and hearts|Pressing a groove for the cable|Painting them pastel pink|Cables neatly clipped on the desk edge",
-  "Upbeat crafty audio. Search \"diy\"",
-  "Cables kept falling behind my desk, so I made clay clips for them.",
-  "DIY cable clips ☁️|air-dry clay|shape + paint|no more lost cables",
-  "Small fix, big difference ☁️ What's the most annoying thing on your desk?",
-  "#diydesk #airdryclay #cablemanagement #deskdecor"),
-
 # May 20 Thu
 "2027-05-20": E("Making my small desk feel bigger", 12,
   "Tricks for a tiny desk: monitor on an arm, keyboard tray, wall shelf, and only three things on the desk.",
@@ -98,14 +72,6 @@ X = {
   "#wfhlife #techjobs #relatable #codingtutor"),
 
 # May 25 Tue
-"2027-05-25": E('DIY scented drawer sachets', 12,
-  'Fill small fabric bags with dried lavender and rice. Tuck them in your desk drawer so it smells nice every time you open it.',
-  'Dried lavender and rice in a bowl|Spooning it into small fabric bags|Tying them with pink ribbon|Placing one in the desk drawer|Opening the drawer, taking a deep breath',
-  'Soft acoustic. Search "soft acoustic"',
-  'My desk drawer now smells like lavender. Small thing, big mood.',
-  'desk drawer upgrade 💜|lavender + rice|tie it|open drawer, breathe in',
-  'A tiny thing that makes WFH feel nicer. Which scent would you pick? 💜',
-  '#diy #lavender #deskorganization #cozyhome'),
 # May 27 Thu
 "2027-05-27": E("WFH before a long weekend be like", 10,
   "The last afternoon before a long weekend: answering things fast, setting the out-of-office, closing the laptop with joy.",
@@ -126,15 +92,6 @@ X = {
   "#longweekend #wfhproblems #relatable #worklifebalance"),
 
 # Jun 1 Tue
-"2027-06-01": E("DIY seashell keycap for summer", 15,
-  "Start June with a summer DIY: glue a tiny seashell into a clear keycap with sand-colored resin.",
-  "Tiny seashells on a tray|Dropping a pinch of sand and a shell into a clear keycap|Filling with resin|Curing it|Seashell keycap on the keyboard, typing",
-  "Beachy trending audio. Search \"beach vibes\"",
-  "Couldn't go to the beach, so I put the beach on my keyboard.",
-  "DIY seashell keycap 🐚|sand + a tiny shell|resin|beach on my keyboard 🌊",
-  "Summer has officially started on my desk 🐚 Which key would you put it on?",
-  "#diykeycap #summerdiy #resinart #mechanicalkeyboard"),
-
 # Jun 3 Thu
 "2027-06-03": E("My WFH water rule for summer", 10,
   "A big bottle with time marks on it and a rule: finish it by 5pm. Show the level going down through the day.",
@@ -155,15 +112,6 @@ X = {
   "#codinghumor #developerlife #snacktime #techtok"),
 
 # Jun 8 Tue
-"2027-06-08": E("DIY sunset lamp shade", 12,
-  "Make a cheap lamp glow like a sunset with orange and pink tissue paper on the shade.",
-  "Plain white lamp on the desk|Cutting tissue paper in pink and orange|Gluing it in strips around the shade|Switching it on in the evening|Warm sunset glow over the keyboard",
-  "Golden-hour trending audio. Search \"golden hour\"",
-  "Tissue paper and glue. Now I get golden hour at my desk all evening.",
-  "DIY sunset lamp 🌅|tissue paper|glue|golden hour all night ✨",
-  "Golden hour, but make it every evening 🌅 Would you try this?",
-  "#diylamp #goldenhour #cozydesk #roomdecor"),
-
 # Jun 10 Thu
 "2027-06-10": E("How I take tutoring calls when it's hot", 12,
   "Summer call setup: fan behind the camera, blinds half down, lighter top, ice water off-screen. What students see vs reality.",
@@ -184,15 +132,6 @@ X = {
   "#wfhlife #remotework #littlethings #cozydesk"),
 
 # Jun 15 Tue
-"2027-06-15": E("DIY keycap puller holder", 12,
-  "Make a cute holder so your keycap puller and switch tester always have a home. Uses a small jar, clay and paint.",
-  "Keycap puller lost under papers|Small jar with clay pressed on the lid|Shaping a tiny keycap on top|Painting it pink|Puller standing in the jar next to the keyboard",
-  "Crafty upbeat audio. Search \"diy craft\"",
-  "I kept losing my keycap puller, so I gave it its own little house.",
-  "DIY keycap puller holder 🔧|small jar|clay keycap on top|never lost again",
-  "Keyboard people, where does your keycap puller live? 😂",
-  "#diydesk #mechanicalkeyboard #keyboardaccessories #crafting"),
-
 # Jun 17 Thu
 "2027-06-17": E("Saying no to meetings that could be messages", 10,
   "Gentle boundary tip: reply to a vague meeting invite with 'can we do this in a message?' and show the hour you get back.",
@@ -213,15 +152,6 @@ X = {
   "#juneteenth #blackintech #learntocode #techcommunity"),
 
 # Jun 22 Tue
-"2027-06-22": E("DIY sun catcher for the desk window", 15,
-  "The day after the longest day: hang a homemade sun catcher of beads and a crystal so rainbows dance over the desk.",
-  "Plain window above the desk|Threading pink beads onto fishing line|Adding a small glass crystal at the bottom|Hanging it in the window|Rainbows moving across the keyboard",
-  "Dreamy trending audio. Search \"rainbow\"",
-  "Beads, a crystal and some string. Now the sun throws rainbows on my keyboard.",
-  "DIY sun catcher 🌈|beads + crystal|hang it up|rainbows on my desk ✨",
-  "This made my whole week 🌈 Would you make one?",
-  "#suncatcher #summerdiy #roomdecor #cozydesk"),
-
 # Jun 24 Thu
 "2027-06-24": E("Morning light vs afternoon light at my desk", 12,
   "Show how the desk changes through the day and how you move the lamp and blinds to keep it comfortable on camera and for your eyes.",
@@ -242,15 +172,6 @@ X = {
   "#codinghumor #codingtutor #learntocode #programmerlife"),
 
 # Jun 29 Tue
-"2027-06-29": E("DIY fabric pin board for my desk wall", 15,
-  "Cover a cork board in pastel fabric and add ribbon criss-crosses to hold photos and notes.",
-  "Plain cork board|Wrapping it in pink gingham fabric|Stapling it on the back|Adding ribbon in criss-cross lines|Tucking in photos and sticky notes, hanging it up",
-  "Upbeat DIY audio. Search \"room makeover\"",
-  "A cork board, some fabric and ribbon. My desk wall finally looks put together.",
-  "DIY pin board 📌|fabric wrap|ribbon criss-cross|memory wall ✨",
-  "What would you pin on yours? 📌",
-  "#diyroomdecor #pinboard #deskwall #pinkaesthetic"),
-
 # Jul 1 Thu
 "2027-07-01": E("Second half of the year: my WFH reset list", 12,
   "July 1st. Five small things to reset for the second half of the year: clean inbox, new notebook, updated goals, desk wipe, calendar blocked for breaks.",
@@ -271,15 +192,6 @@ X = {
   "#longweekend #wfhproblems #pov #relatable"),
 
 # Jul 6 Tue
-"2027-07-06": E("DIY mini desk fan cover", 12,
-  "Dress up a plain little desk fan with a pastel ribbon wrap and tiny stickers so it fits the pink desk.",
-  "Plain black mini fan|Wrapping the base and stand in pink ribbon|Adding star stickers|Switching it on|Hair blowing as you type",
-  "Breezy summer trending audio. Search \"summer breeze\"",
-  "My fan was ugly, so it got a pink makeover. Heatwave approved.",
-  "desk fan glow-up 🌀|ribbon wrap|cute stickers|heatwave ready",
-  "Even the fan has to match 😂 What's your heatwave essential?",
-  "#deskmakeover #diydecor #summerdesk #pinkdesk"),
-
 # Jul 8 Thu
 "2027-07-08": E("Keeping my desk cool in July", 12,
   "Cheap ways to keep the workspace cool: frozen bottle in front of a fan, light-coloured desk mat, closing blinds before noon, working early.",
@@ -300,15 +212,6 @@ X = {
   "#heatwave #wfhlife #expectationvsreality #relatable"),
 
 # Jul 13 Tue
-"2027-07-13": E("DIY keyboard dust cover", 15,
-  "Sew or fold a simple fabric cover to keep dust off your keyboard. No sewing machine needed with fabric glue.",
-  "Dust on keycaps under the light|Measuring fabric around the keyboard|Gluing the edges with fabric glue|Adding a bow on top|Lifting it off in the morning: clean keys",
-  "Cozy crafting audio. Search \"crafting\"",
-  "Fabric, glue and a bow. My keyboard sleeps under a blanket now.",
-  "DIY keyboard cover 🎀|measure|glue|my keyboard has a blanket",
-  "Does your keyboard need a blanket too? 🎀",
-  "#diykeyboard #mechanicalkeyboard #sewingproject #cozydesk"),
-
 # Jul 15 Thu
 "2027-07-15": E("What my desk looks like during a lesson", 12,
   "Behind the scenes of a tutoring lesson: what's on each screen, the notes, the whiteboard, and the snacks just out of shot.",
@@ -329,15 +232,6 @@ X = {
   "#worldemojiday #codingtutor #wfhlife #trend"),
 
 # Jul 20 Tue
-"2027-07-20": E("DIY painted plant pots", 12,
-  "Paint plain terracotta pots with pink, checkered and wavy designs for the desk plants.",
-  "Plain terracotta pots in a row|Painting a pink base coat|Adding checkered and wavy patterns|Planting small succulents|Pots lined up next to the keyboard",
-  "Soft indie trending audio. Search \"plant aesthetic\"",
-  "Plain pots, a little paint, and my desk plants got new outfits.",
-  "DIY painted pots 🪴|base coat|checkers + waves|desk plants glow-up",
-  "Which pattern is your favorite? 🪴",
-  "#paintedpots #plantdecor #diycrafts #deskplants"),
-
 # Jul 22 Thu
 "2027-07-22": E("The 3 apps I close to get work done", 10,
   "No names: show the types of apps you close when you need to focus (social, messages, news) and the quiet that follows.",
@@ -357,15 +251,6 @@ X = {
   "Please tell me I'm not the only one who talks to their desk stuff 😅",
   "#keyboardmemes #mechanicalkeyboard #deskaesthetic #relatable"),
 # Jul 27 Tue
-"2027-07-27": E("DIY desk shelf from a wooden crate", 15,
-  "Turn a cheap wooden crate into a small shelf that sits on the desk to lift the monitor and store things underneath.",
-  "Plain wooden crate|Sanding the edges|Painting it soft pink|Turning it on its side on the desk|Monitor on top, notebooks and switches underneath",
-  "Upbeat DIY audio. Search \"diy makeover\"",
-  "One crate, some sandpaper and pink paint. Now my monitor is higher and my desk is tidier.",
-  "DIY crate desk shelf 📦|sand|paint pink|monitor up, mess away",
-  "Budget desk upgrade 📦 Would you try this?",
-  "#diyshelf #deskupgrade #budgetdecor #deskorganization"),
-
 # Jul 29 Thu
 "2027-07-29": E("How I plan August when I work from home", 12,
   "End of July planning: blocking holidays, lesson days and a slower week in the calendar before August starts.",
