@@ -1,4 +1,4 @@
-# Extra days May 1 - Jul 31, 2027: Tue = Desk DIY, Thu = Desk Kitchen, Sat = Trend Saturday
+# Extra days May 1 - Jul 31, 2027: Tue = Desk DIY, Thu = WFH Thursday, Sat = Trend Saturday
 from common import E
 
 X = {
@@ -23,15 +23,14 @@ X = {
   "#maythe4th #diykeycap #resinart #mechanicalkeyboard"),
 
 # May 6 Thu (Teacher Appreciation Week)
-"2027-05-06": E("Thank-you cookies for my coding students", 15,
-  "Teacher Appreciation Week, flipped: you bake simple sugar cookies decorated with code brackets for your students.",
-  "Mixing cookie dough in a bowl|Cutting cookies into square 'keycap' shapes|Piping { } and </> in pink icing|Cookies on a plate next to the keyboard|Taking one bite at the desk",
-  "Sweet, upbeat baking audio. Search \"baking aesthetic\"",
-  "It's Teacher Appreciation Week, but I made cookies for my students. They do the hard part.",
-  "teacher appreciation week 🍎|but I baked for my students|{ cookies }|</> they earned it",
-  "Teachers deserve love, but so do students who don't give up 🍪 Tag a teacher who changed your life.",
-  "#teacherappreciationweek #codingtutor #bakingtime #cookiedecorating"),
-
+"2027-05-06": E("My tutor desk must-haves", 12,
+  "Teacher Appreciation Week. The four things on your desk that make every lesson easier: whiteboard, second screen, good mic, snack.",
+  "Mini whiteboard with a diagram|Second screen showing the student's code|Mic close-up|A small snack bowl|Wide shot of the tutor desk",
+  "Upbeat lofi. Search \"teacher\" or \"study lofi\"",
+  "It's Teacher Appreciation Week, so here's what's on my tutor desk.",
+  "m|y| |c|o|d|i|n|g| |t|u|t|o|r| |d|e|s|k| |✏|️|||m|i|n|i| |w|h|i|t|e|b|o|a|r|d|||s|e|c|o|n|d| |s|c|r|e|e|n|||g|o|o|d| |m|i|c| |🎙|️|||s|n|a|c|k|s|,| |a|l|w|a|y|s",
+  "Happy Teacher Appreciation Week 🍎 Want a lesson at this desk? DM 'CODE'.",
+  "#teacherappreciationweek #codingtutor #wfh #desksetup"),
 # May 8 Sat
 "2027-05-08": E('Teacher Appreciation Week: my favourite teacher', 12,
   'Teacher Appreciation Week. A short, warm reel about the teacher who got you into tech, and what you copy from them as a tutor now.',
@@ -51,14 +50,14 @@ X = {
   'Thrift flips are my favourite. Snacks or keycaps on yours? 🍪',
   '#thriftflip #diy #deskdecor #upcycle'),
 # May 13 Thu
-"2027-05-13": E('Iced brown sugar oat latte between calls', 12,
-  'Shake espresso with brown sugar syrup and ice, top with oat milk. Made in the 10 minutes between two calls.',
-  'Calendar on screen: 10-minute gap|Brown sugar syrup into a jar|Shaking espresso and ice|Oat milk pour (slow-mo)|Back at the desk as the call starts',
-  'Upbeat lofi. Search "coffee lofi"',
-  'I have ten minutes between calls, which is exactly enough for this.',
-  '10 min between calls ⏱️|brown sugar|espresso + shake|oat milk 🤎|back on mute',
-  'The between-calls latte. What do you make when you get a 10-minute break? ☕',
-  '#icedlatte #coffeerecipe #wfhlife #coffeetime'),
+"2027-05-13": E("Batch your tasks: my Thursday power hour", 12,
+  "One hour for all the small boring tasks: emails, invoices, replies. Show the list shrinking fast.",
+  "To-do list with 12 tiny tasks|Timer set to 60 minutes|Fast typing, ticking items off|Empty list, timer still running|Leaning back with a smile",
+  "Fast upbeat audio. Search \"productive\"",
+  "All my tiny boring tasks go into one hour on Thursday. Then they're gone.",
+  "m|y| |T|h|u|r|s|d|a|y| |p|o|w|e|r| |h|o|u|r| |⚡|||1|2| |t|i|n|y| |t|a|s|k|s|||6|0| |m|i|n|u|t|e|s|||a|l|l| |d|o|n|e| |✅",
+  "Batching changed my week. What's the task you always put off?",
+  "#productivity #timemanagement #wfh #worksmarter"),
 # May 15 Sat
 "2027-05-15": E("POV: your keyboard friend hears a new switch", 8,
   "A short POV that keyboard people will send to each other. Over-the-top reaction to one keypress.",
@@ -80,15 +79,14 @@ X = {
   "#diydesk #airdryclay #cablemanagement #deskdecor"),
 
 # May 20 Thu
-"2027-05-20": E("The 5-minute desk salad jar", 12,
-  "A layered salad in a jar you make once and eat at your desk. Dressing at the bottom, greens on top.",
-  "Empty glass jar on the counter|Layering dressing, chickpeas, cucumber, tomato, greens|Lid on, into the fridge|At lunch: shaking the jar|Eating it at the desk",
-  "Fresh upbeat audio. Search \"healthy lunch\"",
-  "Dressing first, greens last, shake at lunch. Best five minutes of my morning.",
-  "5-minute salad jar 🥗|dressing first|greens last|shake + eat at my desk",
-  "Lunch is ready before my first meeting 🥗 Would you eat this at your desk?",
-  "#saladjar #wfhlunch #mealprep #healthylunch"),
-
+"2027-05-20": E("Making my small desk feel bigger", 12,
+  "Tricks for a tiny desk: monitor on an arm, keyboard tray, wall shelf, and only three things on the desk.",
+  "Crowded small desk, wide|Monitor moved onto an arm|Adding a small wall shelf|Removing everything but three things|Wide 'after' with lots of space",
+  "Satisfying audio. Search \"small space\" or \"before after\"",
+  "My desk is tiny, so everything goes up, not out.",
+  "s|m|a|l|l| |d|e|s|k|,| |m|o|r|e| |s|p|a|c|e| |📏|||m|o|n|i|t|o|r| |o|n| |a|n| |a|r|m|||s|h|e|l|f| |a|b|o|v|e|||o|n|l|y| |3| |t|h|i|n|g|s| |o|n| |t|h|e| |d|e|s|k",
+  "Small desk people, what's your best trick?",
+  "#smallspace #desksetup #wfh #homeoffice"),
 # May 22 Sat
 "2027-05-22": E("Me explaining my job to my family", 10,
   "A trend where you explain what you do and the family nods without understanding. Easy text-only format.",
@@ -109,15 +107,14 @@ X = {
   'A tiny thing that makes WFH feel nicer. Which scent would you pick? 💜',
   '#diy #lavender #deskorganization #cozyhome'),
 # May 27 Thu
-"2027-05-27": E("Pink lemonade for a hot WFH afternoon", 12,
-  "A simple homemade pink lemonade with raspberries. Bright and summery for the first warm days.",
-  "Squeezing lemons into a jug|Mashing raspberries|Stirring in sugar and cold water|Pouring over ice|Glass sweating on the desk next to the keyboard",
-  "Summery trending audio. Search \"summer vibes\"",
-  "Lemons, raspberries, a little sugar and ice. Summer at my desk.",
-  "pink lemonade at my desk 🍋|lemons|raspberries|ice ice ice 🧊",
-  "First warm day = pink lemonade 🍋 What's your summer desk drink?",
-  "#pinklemonade #summerdrinks #wfhlife #easyrecipe"),
-
+"2027-05-27": E("WFH before a long weekend be like", 10,
+  "The last afternoon before a long weekend: answering things fast, setting the out-of-office, closing the laptop with joy.",
+  "Typing very fast|Setting the out-of-office message|Clock hitting 5pm|Closing the laptop and grabbing a bag",
+  "Trending holiday audio. Search \"weekend\" or \"vacation mode\"",
+  "No voiceover.",
+  "W|F|H| |b|e|f|o|r|e| |a| |l|o|n|g| |w|e|e|k|e|n|d| |🏖|️|||t|y|p|i|n|g| |a|t| |2|0|0| |w|p|m|||o|u|t|-|o|f|-|o|f|f|i|c|e|:| |O|N|||b|y|e| |👋",
+  "Long weekend energy. Where are you going? 🏖️",
+  "#longweekend #wfh #relatable #outofoffice"),
 # May 29 Sat
 "2027-05-29": E("Long weekend: me vs my laptop", 8,
   "Memorial Day weekend trend. You try to ignore your laptop, but it keeps 'calling' you.",
@@ -139,15 +136,14 @@ X = {
   "#diykeycap #summerdiy #resinart #mechanicalkeyboard"),
 
 # Jun 3 Thu
-"2027-06-03": E("Baked mini donuts with pink glaze", 15,
-  "For National Donut Day this week: easy oven-baked mini donuts with a strawberry glaze.",
-  "Piping batter into a mini donut tray|Into the oven|Dipping warm donuts in pink glaze|Sprinkles on top|Donut next to the keyboard, one bite",
-  "Sweet, bouncy trending audio. Search \"donut\"",
-  "Mini donuts, baked not fried, with pink glaze. It's National Donut Day on Friday, so we're early.",
-  "baked mini donuts 🍩|pipe|bake|pink glaze|donut day ready 💗",
-  "Pink glaze or chocolate? 🍩 Save this for Donut Day.",
-  "#nationaldonutday #bakeddonuts #bakingtime #pinkaesthetic"),
-
+"2027-06-03": E("My WFH water rule for summer", 10,
+  "A big bottle with time marks on it and a rule: finish it by 5pm. Show the level going down through the day.",
+  "Bottle with hand-drawn time marks|Morning: full bottle next to the keyboard|Afternoon: half empty|5pm: empty, little celebration",
+  "Light summer audio. Search \"summer vibes\"",
+  "It's getting hot, so I made myself a water rule. Empty bottle by five.",
+  "m|y| |s|u|m|m|e|r| |W|F|H| |w|a|t|e|r| |r|u|l|e| |💧|||m|a|r|k|s| |o|n| |t|h|e| |b|o|t|t|l|e|||e|m|p|t|y| |b|y| |5|p|m|||i|t| |w|o|r|k|s",
+  "Hydration check 💧 How much have you had today?",
+  "#hydration #wfh #summerwfh #healthyhabits"),
 # Jun 5 Sat
 "2027-06-05": E("Rating my desk snacks like a code review", 12,
   "A funny trend mixing your two worlds: you review snacks with code-review comments like 'LGTM' and 'needs changes'.",
@@ -169,15 +165,14 @@ X = {
   "#diylamp #goldenhour #cozydesk #roomdecor"),
 
 # Jun 10 Thu
-"2027-06-10": E("Cold noodle bowl for a hot work day", 15,
-  "A quick cold sesame noodle lunch you can eat at the desk on a hot day.",
-  "Boiling noodles, then rinsing them cold|Mixing sesame, soy and a little honey|Tossing with cucumber and spring onion|Into a bowl with chopsticks|Eating at the desk with a fan on",
-  "Chill lofi. Search \"cooking lofi\"",
-  "Too hot to cook? Cold noodles, sesame sauce, cucumber. Ten minutes and no oven.",
-  "cold noodles for hot days 🥢|cook + rinse cold|sesame sauce|10 min, no oven",
-  "My go-to summer desk lunch 🥢 Save it for the next heatwave.",
-  "#coldnoodles #wfhlunch #summerrecipes #easyrecipe"),
-
+"2027-06-10": E("How I take tutoring calls when it's hot", 12,
+  "Summer call setup: fan behind the camera, blinds half down, lighter top, ice water off-screen. What students see vs reality.",
+  "What students see: calm, nice lighting|Reality: fan blasting, hair moving|Blinds half down against the sun|Ice water hidden below the screen",
+  "Trending 'expectation vs reality' audio. Search \"expectation reality\"",
+  "This is how I survive afternoon lessons in a Cyprus summer.",
+  "s|u|m|m|e|r| |t|u|t|o|r|i|n|g| |c|a|l|l|s| |☀|️|||w|h|a|t| |s|t|u|d|e|n|t|s| |s|e|e|||w|h|a|t|'|s| |r|e|a|l|l|y| |h|a|p|p|e|n|i|n|g| |🌀|||i|c|e| |w|a|t|e|r|,| |a|l|w|a|y|s",
+  "Cyprus summers are no joke. How hot is it where you work?",
+  "#wfh #summer #codingtutor #relatable"),
 # Jun 12 Sat
 "2027-06-12": E("Things that are just better when you work from home", 10,
   "A fast list-style trend: quick clips of small WFH joys.",
@@ -199,15 +194,14 @@ X = {
   "#diydesk #mechanicalkeyboard #keyboardaccessories #crafting"),
 
 # Jun 17 Thu
-"2027-06-17": E("Frozen yogurt bark for desk snacking", 12,
-  "Spread yogurt on a tray, top with berries and freeze. An easy cold snack for summer afternoons.",
-  "Spreading yogurt on a lined tray|Scattering strawberries and blueberries|Into the freezer|Snapping it into pieces|Eating a piece at the desk",
-  "Fresh pop trending audio. Search \"summer snack\"",
-  "Yogurt, berries, freezer. Snap it into pieces and snack all afternoon.",
-  "frozen yogurt bark 🍓|yogurt|berries|freeze + snap ❄️",
-  "Healthy-ish and so pretty 🍓 Save this for a hot day.",
-  "#yogurtbark #healthysnacks #summerrecipes #wfhsnacks"),
-
+"2027-06-17": E("Saying no to meetings that could be messages", 10,
+  "Gentle boundary tip: reply to a vague meeting invite with 'can we do this in a message?' and show the hour you get back.",
+  "Calendar invite: 'quick sync?'|Typing: 'happy to, could we do it in a message?'|Reply: 'sure!'|You enjoying an hour of focus",
+  "Trending satisfying audio. Search \"main character\"",
+  "One message saved me an hour today.",
+  "c|o|u|l|d| |t|h|i|s| |b|e| |a| |m|e|s|s|a|g|e|?| |📩|||a|s|k|e|d| |n|i|c|e|l|y|||g|o|t| |a|n| |h|o|u|r| |b|a|c|k|||f|o|c|u|s| |m|o|d|e| |✨",
+  "Polite boundaries are a WFH superpower. Would you send this?",
+  "#wfh #boundaries #productivity #remotework"),
 # Jun 19 Sat (Juneteenth)
 "2027-06-19": E("Free coding resources by Black creators I recommend", 12,
   "A respectful Juneteenth post. Talk to camera and point to the types of free resources by Black educators and communities that you recommend, and ask viewers to share theirs. Check names and links yourself before posting.",
@@ -229,15 +223,14 @@ X = {
   "#suncatcher #summerdiy #roomdecor #cozydesk"),
 
 # Jun 24 Thu
-"2027-06-24": E("Whipped coffee float", 12,
-  "A summer twist: whipped coffee spooned over vanilla ice cream and cold milk.",
-  "Whisking instant coffee, sugar and hot water until fluffy|Scoop of vanilla ice cream in a glass|Pouring cold milk|Spooning whipped coffee on top|Spoon dig at the desk",
-  "Sweet cafe audio. Search \"cafe at home\"",
-  "Whipped coffee, but make it dessert. Ice cream, milk, fluffy coffee on top.",
-  "whipped coffee float ☕🍦|whip it|ice cream|milk|coffee cloud on top",
-  "Is this a drink or dessert? You decide ☕🍦",
-  "#whippedcoffee #coffeefloat #cafeathome #summerdrinks"),
-
+"2027-06-24": E("Morning light vs afternoon light at my desk", 12,
+  "Show how the desk changes through the day and how you move the lamp and blinds to keep it comfortable on camera and for your eyes.",
+  "9am: bright soft morning light|1pm: harsh sun, blinds down|4pm: golden light on the keyboard|7pm: lamp on, cozy",
+  "Soft lofi. Search \"golden hour\"",
+  "Same desk, four different lights. I move the blinds and the lamp all day.",
+  "m|y| |d|e|s|k| |a|t| |9|a|m| |☀|️|||1|p|m| |😎|||4|p|m| |🌅|||7|p|m| |💡",
+  "Golden hour at the desk is my favourite. Which one's yours?",
+  "#goldenhour #desksetup #wfh #cozydesk"),
 # Jun 26 Sat
 "2027-06-26": E("Coding tutor bingo", 10,
   "A save-and-share format: a bingo card of things that happen in every coding lesson. Viewers comment how many they got.",
@@ -259,15 +252,14 @@ X = {
   "#diyroomdecor #pinboard #deskwall #pinkaesthetic"),
 
 # Jul 1 Thu
-"2027-07-01": E("Watermelon slushie in my blender", 10,
-  "Three ingredients, one blender. Bright pink and perfect for July.",
-  "Cutting watermelon into cubes|Into the blender with ice and lime|Blending|Pouring into a glass|Slushie next to the keyboard",
-  "Juicy summer trending audio. Search \"watermelon\"",
-  "Watermelon, ice and lime. That's it. It's July at my desk.",
-  "watermelon slushie 🍉|watermelon|ice|lime|hello July",
-  "Hello July 🍉 What's your favorite summer fruit?",
-  "#watermelon #slushie #summerdrinks #hellojuly"),
-
+"2027-07-01": E("Second half of the year: my WFH reset list", 12,
+  "July 1st. Five small things to reset for the second half of the year: clean inbox, new notebook, updated goals, desk wipe, calendar blocked for breaks.",
+  "Inbox going from 300 to 0|New notebook opened|Writing three goals|Blocking breaks in the calendar|Wide clean desk",
+  "Fresh start audio. Search \"new beginnings\"",
+  "Half the year is gone, so today I'm resetting everything small.",
+  "s|e|c|o|n|d| |h|a|l|f| |o|f| |2|0|2|7| |r|e|s|e|t| |✨|||i|n|b|o|x| |z|e|r|o|||n|e|w| |n|o|t|e|b|o|o|k|||3| |g|o|a|l|s|||b|r|e|a|k|s| |i|n| |t|h|e| |c|a|l|e|n|d|a|r",
+  "Happy second half of the year 📒 What are you resetting?",
+  "#midyearreset #wfh #goals #productivity"),
 # Jul 3 Sat
 "2027-07-03": E("POV: holiday weekend and you're the only one online", 8,
   "A US holiday-weekend relatable POV: the team chat is silent and you're still at your desk.",
@@ -289,15 +281,14 @@ X = {
   "#deskmakeover #diydecor #summerdesk #pinkdesk"),
 
 # Jul 8 Thu
-"2027-07-08": E("Chocolate-dipped strawberries for World Chocolate Day", 12,
-  "World Chocolate Day was yesterday, so treat yourself today. Pink and white chocolate dipped strawberries.",
-  "Melting white chocolate tinted pink|Dipping strawberries|Drizzling dark chocolate lines|Setting them on a tray|Eating one at the desk",
-  "Sweet, slow trending audio. Search \"chocolate\"",
-  "World Chocolate Day was yesterday, so I'm a day late with pink chocolate strawberries.",
-  "chocolate strawberries 🍓🍫|pink white chocolate|dark drizzle|desk treat",
-  "Late to World Chocolate Day but worth it 🍫 Dark, milk or white?",
-  "#worldchocolateday #chocolatestrawberries #desserttime #pinkaesthetic"),
-
+"2027-07-08": E("Keeping my desk cool in July", 12,
+  "Cheap ways to keep the workspace cool: frozen bottle in front of a fan, light-coloured desk mat, closing blinds before noon, working early.",
+  "Thermometer showing 34°C|Frozen bottle in front of a fan|Swapping to a light desk mat|Blinds down at 11am|Typing comfortably",
+  "Summer chill audio. Search \"summer lofi\"",
+  "It's thirty-four degrees, and I still have to work. Here's how my desk stays cool.",
+  "3|4|°|C| |a|n|d| |s|t|i|l|l| |w|o|r|k|i|n|g| |🥵|||f|r|o|z|e|n| |b|o|t|t|l|e| |+| |f|a|n|||l|i|g|h|t| |d|e|s|k| |m|a|t|||b|l|i|n|d|s| |d|o|w|n| |b|y| |1|1",
+  "Save this for the next heatwave. Any tricks I missed?",
+  "#heatwave #wfh #summerhacks #homeoffice"),
 # Jul 10 Sat
 "2027-07-10": E("How I look vs how I feel on calls in July", 8,
   "A split-screen relatable trend: calm on camera, melting off camera.",
@@ -319,15 +310,14 @@ X = {
   "#diykeyboard #mechanicalkeyboard #sewingproject #cozydesk"),
 
 # Jul 15 Thu
-"2027-07-15": E("Wrap lunch in 7 minutes", 12,
-  "A quick hummus and veggie wrap rolled and toasted, cut in half so the inside shows.",
-  "Spreading hummus on a tortilla|Adding spinach, peppers and feta|Rolling it tight|Toasting it in a pan|Cutting it in half, desk lunch",
-  "Upbeat cooking audio. Search \"quick lunch\"",
-  "Hummus, veggies, feta, roll and toast. Seven minutes and back to work.",
-  "7-minute desk lunch 🌯|hummus|veggies + feta|roll + toast",
-  "Fast enough for a 30-minute lunch break 🌯 What's your go-to?",
-  "#wfhlunch #wraprecipe #quicklunch #easyrecipe"),
-
+"2027-07-15": E("What my desk looks like during a lesson", 12,
+  "Behind the scenes of a tutoring lesson: what's on each screen, the notes, the whiteboard, and the snacks just out of shot.",
+  "Wide desk during a lesson|Screen 1: student's code|Screen 2: your notes|Mini whiteboard sketch|Snacks just out of shot",
+  "Calm lofi. Search \"study lofi\"",
+  "This is what my desk looks like while I'm teaching. Two screens, a whiteboard, and snacks.",
+  "b|e|h|i|n|d| |t|h|e| |s|c|e|n|e|s| |o|f| |a| |l|e|s|s|o|n| |👀|||s|c|r|e|e|n| |1|:| |t|h|e|i|r| |c|o|d|e|||s|c|r|e|e|n| |2|:| |m|y| |n|o|t|e|s|||w|h|i|t|e|b|o|a|r|d|||s|e|c|r|e|t| |s|n|a|c|k|s| |🍪",
+  "Ever wondered what your tutor's desk looks like? Want a seat on the other side? DM 'CODE'.",
+  "#codingtutor #behindthescenes #wfh #learntocode"),
 # Jul 17 Sat (World Emoji Day)
 "2027-07-17": E("Describing my job in emojis", 8,
   "For World Emoji Day: you act out each emoji in quick cuts at your desk.",
@@ -349,15 +339,14 @@ X = {
   "#paintedpots #plantdecor #diycrafts #deskplants"),
 
 # Jul 22 Thu
-"2027-07-22": E("Peach iced tea from scratch", 12,
-  "Brew tea, add a quick peach syrup, pour over ice. Cozy summer desk drink.",
-  "Brewing black tea|Simmering sliced peaches with a little sugar|Mixing tea and peach syrup|Pouring over ice with a peach slice|Sipping it while typing",
-  "Lazy summer trending audio. Search \"summer afternoon\"",
-  "Brewed tea, homemade peach syrup, lots of ice. Afternoon fixed.",
-  "homemade peach iced tea 🍑|brew|peach syrup|over ice 🧊",
-  "Peach or lemon iced tea? 🍑",
-  "#peachicedtea #icedtea #summerdrinks #cafeathome"),
-
+"2027-07-22": E("The 3 apps I close to get work done", 10,
+  "No names: show the types of apps you close when you need to focus (social, messages, news) and the quiet that follows.",
+  "Phone buzzing on the desk|Closing social, messages and news on the laptop|Phone going into a drawer|Quiet desk, typing",
+  "Calm audio after a noisy start. Search \"calm\"",
+  "When I need to focus, three things get closed, and my phone goes in the drawer.",
+  "h|o|w| |I| |a|c|t|u|a|l|l|y| |f|o|c|u|s| |🔕|||c|l|o|s|e| |s|o|c|i|a|l|||c|l|o|s|e| |m|e|s|s|a|g|e|s|||c|l|o|s|e| |n|e|w|s|||p|h|o|n|e| |i|n| |t|h|e| |d|r|a|w|e|r",
+  "The drawer trick works every time. Where does your phone go?",
+  "#focus #productivity #wfh #digitalwellbeing"),
 # Jul 24 Sat
 "2027-07-24": E("Things I say to my keyboard", 8,
   "A silly talking-to-your-stuff trend. Quick cuts of you saying little things to your keyboard during the day.",
@@ -378,15 +367,14 @@ X = {
   "#diyshelf #deskupgrade #budgetdecor #deskorganization"),
 
 # Jul 29 Thu
-"2027-07-29": E("No-bake berry cheesecake cups", 15,
-  "Crushed biscuit, cream cheese and berries layered in little cups. No oven, perfect for late July.",
-  "Crushing biscuits in a bag|Whipping cream cheese with sugar|Layering biscuit, cream and berries in small cups|Into the fridge|Eating one at the desk with a tiny spoon",
-  "Sweet trending audio. Search \"dessert\"",
-  "No oven, ten minutes, and a cheesecake for my afternoon break.",
-  "no-bake cheesecake cups 🍓|biscuit|cream cheese|berries|no oven needed",
-  "Save this for the hottest day of the year 🍓",
-  "#nobakedessert #cheesecakecups #summerdesserts #easyrecipe"),
-
+"2027-07-29": E("How I plan August when I work from home", 12,
+  "End of July planning: blocking holidays, lesson days and a slower week in the calendar before August starts.",
+  "Wall calendar with July almost done|Marking holiday days in pink|Blocking lesson days|Circling a slower week|Sitting back with an iced drink",
+  "Summer lofi. Search \"summer lofi\"",
+  "August is when I slow down, so I plan it before it starts.",
+  "p|l|a|n|n|i|n|g| |a|u|g|u|s|t| |🗓|️|||h|o|l|i|d|a|y|s| |i|n| |p|i|n|k|||l|e|s|s|o|n| |d|a|y|s|||o|n|e| |s|l|o|w| |w|e|e|k| |🌊",
+  "Do you slow down in August, or is it business as usual?",
+  "#planning #wfh #summer #worklifebalance"),
 # Jul 31 Sat
 "2027-07-31": E("Hi, I'm a coding tutor and I work from home in pink", 12,
   "End of July re-introduction for all the new followers. Popular 'about me' trend with quick cuts.",

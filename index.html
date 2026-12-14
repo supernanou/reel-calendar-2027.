@@ -14,7 +14,7 @@
   --bg:#fbf6f8; --surface:#ffffff; --ink:#2b1f29; --muted:#7b6a77; --line:#eddfe6; --key:#f4eaef; --keyedge:#dcc8d2;
   --accent:#c93a6f;
   --wfh:#1f7f62; --wfh-bg:#ddf2e9; --code:#6a4fc9; --code-bg:#ece6fb; --keys:#c93a6f; --keys-bg:#fbe2ec; --cozy:#a4640c; --cozy-bg:#fbedd5;
-  --diy:#2a64a8; --diy-bg:#deeafa; --cook:#b4461c; --cook-bg:#fde3d5; --trend:#5f6e0f; --trend-bg:#ecf1cd;
+  --diy:#2a64a8; --diy-bg:#deeafa; --trend:#5f6e0f; --trend-bg:#ecf1cd;
   --f-display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
   --f-body:"DM Sans", system-ui, -apple-system, sans-serif;
   --f-mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
@@ -23,13 +23,13 @@
   --bg:#18121a; --surface:#221a23; --ink:#f6eaf1; --muted:#b7a2b1; --line:#3a2d38; --key:#2a2029; --keyedge:#140e14;
   --accent:#f07aa5;
   --wfh:#6fd6ae; --wfh-bg:#173329; --code:#b4a0ff; --code-bg:#2a2245; --keys:#f07aa5; --keys-bg:#3d1d2b; --cozy:#f0b45a; --cozy-bg:#3a2a12;
-  --diy:#8fbcf0; --diy-bg:#1b2a3d; --cook:#f5997a; --cook-bg:#3d2218; --trend:#cfe07a; --trend-bg:#2b3012;
+  --diy:#8fbcf0; --diy-bg:#1b2a3d; --trend:#cfe07a; --trend-bg:#2b3012;
   color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#18121a; --surface:#221a23; --ink:#f6eaf1; --muted:#b7a2b1; --line:#3a2d38; --key:#2a2029; --keyedge:#140e14;
   --accent:#f07aa5;
   --wfh:#6fd6ae; --wfh-bg:#173329; --code:#b4a0ff; --code-bg:#2a2245; --keys:#f07aa5; --keys-bg:#3d1d2b; --cozy:#f0b45a; --cozy-bg:#3a2a12;
-  --diy:#8fbcf0; --diy-bg:#1b2a3d; --cook:#f5997a; --cook-bg:#3d2218; --trend:#cfe07a; --trend-bg:#2b3012;
+  --diy:#8fbcf0; --diy-bg:#1b2a3d; --trend:#cfe07a; --trend-bg:#2b3012;
   color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--f-body);
@@ -50,14 +50,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .pill{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font-size:13px;font-weight:600;border:1px solid transparent}
 .p-wfh{background:var(--wfh-bg);color:var(--wfh)} .p-code{background:var(--code-bg);color:var(--code)}
 .p-keys{background:var(--keys-bg);color:var(--keys)} .p-cozy{background:var(--cozy-bg);color:var(--cozy)}
-.p-diy{background:var(--diy-bg);color:var(--diy)} .p-cook{background:var(--cook-bg);color:var(--cook)} .p-trend{background:var(--trend-bg);color:var(--trend)}
+.p-diy{background:var(--diy-bg);color:var(--diy)} .p-trend{background:var(--trend-bg);color:var(--trend)}
 .pill.filter{border-color:var(--line);background:var(--surface);color:var(--muted)}
 .pill.filter[aria-pressed="true"].f-wfh{background:var(--wfh-bg);color:var(--wfh);border-color:transparent}
 .pill.filter[aria-pressed="true"].f-code{background:var(--code-bg);color:var(--code);border-color:transparent}
 .pill.filter[aria-pressed="true"].f-keys{background:var(--keys-bg);color:var(--keys);border-color:transparent}
 .pill.filter[aria-pressed="true"].f-cozy{background:var(--cozy-bg);color:var(--cozy);border-color:transparent}
 .pill.filter[aria-pressed="true"].f-diy{background:var(--diy-bg);color:var(--diy);border-color:transparent}
-.pill.filter[aria-pressed="true"].f-cook{background:var(--cook-bg);color:var(--cook);border-color:transparent}
 .pill.filter[aria-pressed="true"].f-trend{background:var(--trend-bg);color:var(--trend);border-color:transparent}
 .dot{width:8px;height:8px;border-radius:50%;background:currentColor}
 
@@ -97,7 +96,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hero{font:700 11px var(--f-mono);letter-spacing:.06em;color:var(--accent);border:1px solid currentColor;border-radius:6px;padding:3px 7px}
 .sec{display:flex;flex-direction:column;gap:7px}
 .sec p{margin:0;max-width:65ch}
-ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
+ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+.cam{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.cam b{color:var(--ink);font-weight:600}
+.setup{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.setup li{padding:8px 10px;border-radius:8px;background:var(--key);font-size:13px}
+.setup b{display:block;font-size:14px}
 .say{margin:0;padding:12px 14px;border-left:3px solid var(--accent);background:var(--key);border-radius:0 10px 10px 0;font-style:italic}
 .cards{display:flex;flex-direction:column;gap:6px}
 .card{display:flex;gap:10px;align-items:baseline;padding:8px 10px;border-radius:8px;background:var(--key)}
@@ -128,7 +132,7 @@ ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
   <header>
     <div class="label">@itsnanouu · Feb – Dec 2027</div>
     <h1>Reel Calendar 2027</h1>
-    <p class="sub">334 short reels, one for every day: 4 main reels a week (WFH Monday, Code Wednesday, Keyboard Friday, Cozy Sunday) plus 3 lighter bonus reels (Desk DIY Tuesday, Desk Kitchen Thursday, Trend Saturday). Tap a day to see the full brief.</p>
+    <p class="sub">334 short reels, one for every day: 4 main reels a week (WFH Monday, Code Wednesday, Keyboard Friday, Cozy Sunday) plus 3 lighter bonus reels (Desk DIY Tuesday, WFH Thursday, Trend Saturday). Tap a day to see the full brief, with where to put the camera for every shot.</p>
   </header>
 
   <div class="tabs" role="tablist">
@@ -167,7 +171,7 @@ ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
           <li><b>Friday · Keyboard Friday.</b> Builds and ASMR. Usually the ★ big video of the week.</li>
           <li><b>Sunday · Cozy Sunday.</b> Resets, seasonal moments and engagement posts.</li>
           <li><b>Tuesday · Desk DIY Tuesday.</b> Bonus: small, cheap DIY projects for the desk. Very saveable.</li>
-          <li><b>Thursday · Desk Kitchen Thursday.</b> Bonus: quick WFH food and drinks. Reaches the cooking crowd.</li>
+          <li><b>Thursday · WFH Thursday.</b> Bonus: practical, relatable work-from-home life. Tips, calls, focus, breaks and boundaries.</li>
           <li><b>Saturday · Trend Saturday.</b> Bonus: 7–12 second trend, POV and meme reels with trending audio. Lowest effort, widest reach.</li>
           <li><b>Busy week?</b> Skip the bonus reels first. The 4 main reels are the ones that matter.</li>
         </ul>
@@ -181,6 +185,21 @@ ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
           <li><b>Balance the sound.</b> Keyboard or voice at 100%, music at 15–20%.</li>
           <li><b>End with a question or a loop.</b> It brings comments and rewatches.</li>
         </ol>
+      </div>
+      <div class="box">
+        <h3>Camera positions</h3>
+        <p class="note">Every shot in a brief says which of these to use, plus exactly what to frame. Film vertical (9:16), 4K at 30fps, and wipe the lens first.</p>
+        <ul>
+          <li><b>Top-down.</b> Phone on an overhead arm or a tripod with a sideways arm, about 50 cm above the desk, pointing straight down. Lens parallel to the desk.</li>
+          <li><b>Face-on.</b> Tripod behind or beside the monitor at eye level, about 1 m away. Frame chest-up with the desk edge at the bottom.</li>
+          <li><b>Over the shoulder.</b> Tripod behind your chair, a little higher than your head, about 1 m back, tilted down at the screen and keyboard.</li>
+          <li><b>Low side angle.</b> Phone on a mini tripod on the desk, keyboard height, 30–40 cm to the side, angled about 45°. Shows keycaps in profile.</li>
+          <li><b>Close-up.</b> Phone 10–15 cm from the subject on a mini tripod or handheld, 2x lens. Tap to focus on the detail.</li>
+          <li><b>Wide room.</b> Tripod in a corner or doorway, 2–3 m back, chest height, 0.5x lens. Shows the whole desk or room.</li>
+          <li><b>Handheld.</b> Phone in your hand, moving with the action. Walk slowly, elbows in, both hands for steady footage.</li>
+          <li><b>Screen recording.</b> Record the computer screen directly (no phone). Zoom the editor to 150% so code is readable on a phone.</li>
+        </ul>
+        <p class="note">Kit: a phone tripod with a sideways arm covers Top-down, Face-on and Over the shoulder. A small bendy tripod covers Low side angle and Close-up. Face a window or use a soft lamp behind the phone.</p>
       </div>
       <div class="box">
         <h3>Music: how to pick it</h3>
@@ -215,7 +234,8 @@ ol.shots{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
 <div class="toast" id="toast" hidden></div>
 
 <script>
-const P = {wfh:{n:"WFH Monday",s:"WFH"},code:{n:"Code Wednesday",s:"CODE"},keys:{n:"Keyboard Friday",s:"KEYS"},cozy:{n:"Cozy Sunday",s:"COZY"},diy:{n:"Desk DIY Tuesday",s:"DIY"},cook:{n:"Desk Kitchen Thursday",s:"COOK"},trend:{n:"Trend Saturday",s:"TREND"}};
+const P = {wfh:{n:"WFH Mon + Thu",s:"WFH"},code:{n:"Code Wednesday",s:"CODE"},keys:{n:"Keyboard Friday",s:"KEYS"},cozy:{n:"Cozy Sunday",s:"COZY"},diy:{n:"Desk DIY Tuesday",s:"DIY"},trend:{n:"Trend Saturday",s:"TREND"}};
+const CAM = {"TOP": {"n": "Top-down", "d": "Phone on an overhead arm or a tripod with a sideways arm, about 50 cm above the desk, pointing straight down. Lens parallel to the desk."}, "FRONT": {"n": "Face-on", "d": "Tripod behind or beside the monitor at eye level, about 1 m away. Frame chest-up with the desk edge at the bottom."}, "OTS": {"n": "Over the shoulder", "d": "Tripod behind your chair, a little higher than your head, about 1 m back, tilted down at the screen and keyboard."}, "SIDE": {"n": "Low side angle", "d": "Phone on a mini tripod on the desk, keyboard height, 30–40 cm to the side, angled about 45°. Shows keycaps in profile."}, "MACRO": {"n": "Close-up", "d": "Phone 10–15 cm from the subject on a mini tripod or handheld, 2x lens. Tap to focus on the detail."}, "WIDE": {"n": "Wide room", "d": "Tripod in a corner or doorway, 2–3 m back, chest height, 0.5x lens. Shows the whole desk or room."}, "HAND": {"n": "Handheld", "d": "Phone in your hand, moving with the action. Walk slowly, elbows in, both hands for steady footage."}, "SCREEN": {"n": "Screen recording", "d": "Record the computer screen directly (no phone). Zoom the editor to 150% so code is readable on a phone."}};
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const GOALS = [["Feb","5.6K"],["Mar","6.3K"],["Apr","7K"],["May","7.8K"],["Jun","8.6K"],["Jul","9.4K"],["Aug","10.2K"],["Sep","11K"],["Oct","12K"],["Nov","13.5K"],["Dec","15K"]];
 let byDate = {}, month = 1, sel = null, active = new Set(Object.keys(P));
@@ -290,14 +310,17 @@ function renderBrief(){
   const d = new Date(sel + "T12:00:00");
   const dateTxt = d.toLocaleDateString("en-GB", {weekday:"long", day:"numeric", month:"long"});
   const silent = /^No voiceover/i.test(r.say);
+  const cams = (r.cam||[]).map(c => { const i = c.indexOf(":"); return {k:c.slice(0,i).trim(), t:c.slice(i+1).trim()}; }).filter(c => CAM[c.k]);
+  const used = [...new Set(cams.map(c => c.k))];
   const beats = r.onscreen.map((t,i) => `<div class="card"><span class="b">${i===0?"HOOK":"TEXT "+(i+1)}</span><span class="x">${esc(t)}</span></div>`).join("");
   $("brief").innerHTML = `
     <div class="meta"><span class="label">${dateTxt}</span></div>
-    <div class="meta"><span class="pill p-${r.pillar}"><span class="dot"></span>${P[r.pillar].n}</span>
+    <div class="meta"><span class="pill p-${r.pillar}"><span class="dot"></span>${r.pillar==="wfh" ? "WFH "+d.toLocaleDateString("en-GB",{weekday:"long"}) : P[r.pillar].n}</span>
       <span class="len">⏱ ${r.secs} sec</span>${r.hero?'<span class="hero">★ BIG VIDEO</span>':""}</div>
     <h3>${esc(r.title)}</h3>
     <div class="sec"><span class="label">The idea</span><p>${esc(r.concept)}</p></div>
-    <div class="sec"><span class="label">How to record it · shot by shot</span><ol class="shots">${r.shots.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>
+    ${used.length?`<div class="sec"><span class="label">Camera set-up for this reel</span><ul class="setup">${used.map(k=>`<li><b>📷 ${CAM[k].n}</b>${esc(CAM[k].d)}</li>`).join("")}</ul></div>`:""}
+    <div class="sec"><span class="label">How to record it · shot by shot</span><ol class="shots">${r.shots.map((s,i)=>`<li>${esc(s)}${cams[i]?`<span class="cam">📷 <b>${CAM[cams[i].k].n}</b> · ${esc(cams[i].t)}</span>`:""}</li>`).join("")}</ol></div>
     <div class="sec"><span class="label">Music / sound</span><p>🎵 ${esc(r.audio)}</p></div>
     <div class="sec"><span class="label">${silent?"Voiceover":"What to say (voiceover)"}</span>
       ${silent?`<p>${esc(r.say)}</p>`:`<p class="say">“${esc(r.say)}”</p>`}</div>
